@@ -1,4 +1,4 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-36`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-37`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
@@ -116,3 +116,16 @@
 - **Science Case:** Sole compact, bound wide tertiary candidate discovered across all `26` confirmed (`confidence_level = 1`) Gaia DR4 dormant black holes (`11,981 AU` projected at `d = 2,118 pc`, `3.4×` wider than `V404 Cygni`), locked in 2D proper motion (`Δμ = 0.112 mas/yr`, `χ² = 1.75`, `Δv_tan = 1.13 ± 0.87 < v_esc = 1.54 km/s`, `1 in 202,544` empirical field probability, `0/50,000` shifted cones) and 7-band Gaia+PS1 photometry (`Δχ² = +198.7`, `14.1σ` foreground rejection), placing a **`v_kick < 1.59 km/s` (`90%` CL) / `< 1.87 km/s` (`95%` CL)** direct-collapse limit on `Gaia-BH7`'s `14.30 M_☉` black hole.
 - **Minimal Decisive Program (`25 min` total on-source!):**
   - **Northern 8–10m Optical Spectroscopy (`Keck/DEIMOS` or `LRIS`, `Gemini-N/GMOS`, `GTC/OSIRIS+`, or `LBT/MODS`):** One `20–30`-minute medium-resolution red spectrum (`R ≥ 3,000`, `8400–8800 Å` `Ca II` triplet + `Hα`) aligning the slit at `PA = 354.5°` (or offsetting `5.66″` N with a `0.7″–1.0″` slit oriented E–W to eliminate scattered light from `Gaia-BH7`!) yields `σ_RV ≈ 2–4 km/s`, `[Fe/H]`, and `log g` (confirming dwarf gravity at `2,118 pc` and matching `Gaia-BH7`'s systemic `RV` to seal full 6D gravitational binding in a single night!).
+
+---
+
+## Flagship Halo 1-Night Confirmation Brief — `ELG-37` (Ancient Metal-Poor Halo `11,399 AU` Wide Triple Hosting a Dark `1.85 M_☉` Compact Remnant)
+
+- **Target:** `ELG-37` (`Gaia DR4 1485978179549964288` / `TIC 1000902652`, `5.048″` WNW at `PA = 279.0°` from inner halo dark binary `Gaia DR4 1485978183845369856` / `TIC 1000902653`; Boötes / North Galactic Pole `b = +69.20°`, northern spring prime target at `Dec = +39.94°`)
+- **Coordinates (ICRS, J2017.5):**
+  - Inner Halo Binary (`1485978183845369856`): `RA = 14h 10m 33.99s` (`212.641616°`), `Dec = +39° 56′ 12.8″` (`+39.936885°`), `G = 17.345` (`G`-subdwarf, `6,009 K`, `[M/H] = -1.04`, `[Fe/H] = -1.33`, `v_tan = 250.1 km/s`, `Z = +2.11 kpc`)
+  - Outer Halo Tertiary (`ELG-37` / `1485978179549964288`): `RA = 14h 10m 33.55s` (`212.639810°`), `Dec = +39° 56′ 13.6″` (`+39.937104°`), `G = 19.184` (`K4V` subdwarf, `4,681 K`, `r = 19.14`, `i = 18.80`, `z = 18.67`, `RUWE = 0.9831`, `1,022` CCDs)
+- **Science Case:** Cleanly resolved ancient metal-poor Galactic halo wide hierarchical triple (`11,399 AU` projected at zero-point-corrected `d = 2,258 pc`) orbiting a dark `1.852 [1.391, 2.573] M_☉` compact remnant (`84.9%` heavy neutron star / `15.1%` ultra-massive WD; `P = 1,765.7 ± 170.3 d`, `e = 0.255`, `a_0 = 1.235 mas` = `12.94σ`, `TUWE = 0.941`, `flags = 0`; 1-MS `+3.97 mag` & equal MS+MS `+1.26 mag` / `93.4%` photocenter collapse ruled out). Locked by **`1 in 46,152,356`** empirical field odds (`0/43,845` stars within `3.0°`, `Δμ = 0.0813 mas/yr`, `χ² = 0.474`, `0/50,000` shifted cones), an external **`3.6°` DR3-vs-DR4 orbital-reflex proper-motion proof** (`11.2×` snap when subtracting the DR4 orbit), 10-band SDSS+PS1 isochrone match, `2,224` flat ZTF epochs, and a **`v_kick < 0.96 km/s` (`90%` CL) / `< 1.13 km/s` (`95%` CL)** natal-kick ceiling (`0.0%` survival `≥ 3 km/s`).
+- **Minimal Decisive Program (`30 min` single-slit simultaneous pair observation!):**
+  - **Simultaneous Slit Spectroscopy (`Keck/DEIMOS` or `LRIS`, `Gemini-N/GMOS`, `LBT/MODS`, or `MMT/Binospec`, `R ≥ 3,000`):** Place a single long slit at **`PA = 279.0°`** to capture **BOTH the `G = 17.35` inner halo G-subdwarf AND the `G = 19.18` `ELG-37` K4V tertiary simultaneously** in one `30`-minute exposure! This immediately measures (i) systemic halo radial velocity (`RV_host` vs `RV_tert` match within the `K_1 = 10.74 km/s` inner orbital velocity), (ii) shared metal-poor halo metallicity (`[Fe/H] ≈ -1.3`) and dwarf `log g`, and (iii) single-lined (`SB1`) check on the host — followed by a second `15`-minute epoch `~1–2 yr` later to directly measure the `~21 km/s` peak-to-peak `P = 4.83 yr` RV curve and lock `m_2` independent of parallax!
+  - **Deep Radio Pulsar Check (`FAST` / `GBT` L-band):** At `Dec = +39.94°`, `ELG-37` transits near zenith for both `FAST` (`+25.7°` latitude) and `GBT` (`+38.4°` latitude!), enabling a rapid `30`-minute pulsar search for a quiet halo millisecond/recycled neutron star.

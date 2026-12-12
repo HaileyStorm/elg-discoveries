@@ -1,10 +1,10 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-36`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-37`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Release Date:** December 12, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for thirty-six previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY` and `MEAN_SPECTRUM_RVS`), **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for thirty-seven previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY` and `MEAN_SPECTRUM_RVS`), **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
 
 ---
 
@@ -111,6 +111,14 @@ This repository provides **100% offline-reproducible verification scripts, froze
 
 ---
 
+## Wave 11 — Ancient Metal-Poor Galactic Halo Wide Compact-Remnant Triple (`ELG-37`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-12) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-37`](ELG-37_GaiaDR4_1485978179549964288/)** | `Gaia DR4 1485978179549964288` + `1485978183845369856` (`TIC 1000902652` / `1000902653`) · `212.63981°, +39.93710°` (`b = +69.2°`, Boötes / NGP) | **Ancient metal-poor halo (`[M/H] = -1.04`, `250 km/s`) `11,399 AU` wide triple hosting a dark `1.85 M_☉` compact remnant** | **`5.048″` WNW = `11,399 AU` K4V halo tertiary (`RUWE = 0.983`, `1,022` CCDs)** locked to inner `P = 1,765.7 d` (`12.94σ`, `TUWE = 0.941`, `flags = 0`) dark remnant (**DPAC-biased `m_2 = 1.852 [1.391, 2.573] M_☉`, `84.9%` NS / `15.1%` ultra-massive WD**; 1-MS `+3.97m` & MS+MS `+1.26m` / `93.4%` wobble collapse killed); **external DR3→DR4 orbital-reflex proof matches predicted drag to `3.6°` (`0.239` vs `0.272 mas` excess noise) & snaps pair `11.2×` tighter to `Δμ = 0.0813 mas/yr` (`χ² = 0.474`, `p = 0.789`)**; **`3.0°` (`43,845`-star) empirical `P_chance = 1 in 46,152,356` (`0/50,000` shifted cones)**; 10-band SDSS+PS1 SED & `2,224` flat ZTF epochs (`MAD = 0.017–0.020m`); **`v_kick < 0.96 km/s` (`90%` CL) / `< 1.13 km/s` (`95%` CL)** (`0% ≥ 3 km/s`); `0` archive hits | `python3 ELG-37_GaiaDR4_1485978179549964288/verify_elg37.py` |
+
+---
+
 ## Quickstart: Reproduce Every Number & Figure Offline (< 15 Seconds)
 
 ```bash
@@ -168,13 +176,16 @@ python3 ELG-34_35_Hot_Subdwarf_NS_Binaries/verify_elg34_35.py
 
 # Wave 10 — Wide 11,981 AU Hierarchical Triple Around Confirmed 14.30 M_sun Dormant Black Hole Gaia-BH7
 python3 ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py
+
+# Wave 11 — Ancient Halo 11,399 AU Wide Triple Hosting Dark 1.85 M_sun Compact Remnant (1 in 46.2M)
+python3 ELG-37_GaiaDR4_1485978179549964288/verify_elg37.py
 ```
 
 Every script reads only local frozen public-archive CSV/JSON files and compressed cutouts inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv` for Wave 1), prints a full verification ledger, and regenerates the verification plate under `figures/`.
 
 ## Companion Papers & Telescope Follow-Up Proposals
 
-Eight self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 33 figures in [`paper/figures/`](paper/figures/)) cover the complete `ELG-1` through `ELG-36` catalog:
+Nine self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 34 figures in [`paper/figures/`](paper/figures/)) cover the complete `ELG-1` through `ELG-37` catalog:
 
 - **Paper I (`ELG-1` – `ELG-5`):** [`paper/manuscript.md`](paper/manuscript.md) · [`paper/manuscript.tex`](paper/manuscript.tex) — *Mid-Infrared Stellar and Passive-Elliptical Anomalies*
 - **Paper II (`ELG-6` – `ELG-9`, `ELG-21` – `ELG-26`):** [`paper/paper2_compact_object_binaries.md`](paper/paper2_compact_object_binaries.md) · [`paper/paper2_compact_object_binaries.tex`](paper/paper2_compact_object_binaries.tex) — *Ten Gaia DR4 Astrometric Dark-Companion Systems Spanning Substellar Remnants to Massive Neutron Stars*
@@ -184,7 +195,8 @@ Eight self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.te
 - **Paper VI (`ELG-28` – `ELG-31`):** [`paper/paper6_sdb_ns_and_tov_heavy_ns.md`](paper/paper6_sdb_ns_and_tov_heavy_ns.md) · [`paper/paper6_sdb_ns_and_tov_heavy_ns.tex`](paper/paper6_sdb_ns_and_tov_heavy_ns.tex) — *Raw Gaia DR4 Astrometry Uncovers a `123σ` Hot Subdwarf + Dark Chandrasekhar-Limit Companion and Three Heavy Neutron-Star Binaries*
 - **Paper VII (`ELG-32` – `ELG-35`):** [`paper/paper7_ultramassive_wd_and_sdb_neutron_stars.md`](paper/paper7_ultramassive_wd_and_sdb_neutron_stars.md) · [`paper/paper7_ultramassive_wd_and_sdb_neutron_stars.tex`](paper/paper7_ultramassive_wd_and_sdb_neutron_stars.tex) — *Mining the `gaiadr4.nss_masses = NULL` Degenerate Blind Spot: Two Ultra-Massive White Dwarf + Neutron Star Binaries and Two Hot Subdwarf + Neutron Star Binaries*
 - **Paper VIII (`ELG-36` standalone):** [`paper/paper8_gaia_bh7_hierarchical_triple.md`](paper/paper8_gaia_bh7_hierarchical_triple.md) · [`paper/paper8_gaia_bh7_hierarchical_triple.tex`](paper/paper8_gaia_bh7_hierarchical_triple.tex) — *`ELG-36` (`Gaia-BH7 B`): A Wide `12,000 AU` Comoving Hierarchical Tertiary Around the Confirmed `14.30 M_☉` Dormant Black Hole `Gaia-BH7` and a Direct `< 1.6 km/s` Limit on Black-Hole Natal Kicks*
-- **Follow-Up Observing Proposals (`ELG-1` – `ELG-36`, JWST MIRI/NIRCam, Keck/VLT/Gemini/GTC/LBT/Magellan, SPHERE/Roman, ALMA/NOEMA/VLBA, Chandra/VLA/MeerKAT/FAST):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
+- **Paper IX (`ELG-37` standalone):** [`paper/paper9_elg37_halo_compact_triple.md`](paper/paper9_elg37_halo_compact_triple.md) · [`paper/paper9_elg37_halo_compact_triple.tex`](paper/paper9_elg37_halo_compact_triple.tex) — *`ELG-37`: An Ancient Metal-Poor Galactic Halo Wide Hierarchical Triple (`11,400 AU`) Hosting a Dark `1.85 M_☉` Compact Remnant With `< 1 km/s` Kick Ceiling and External DR3–DR4 Orbital Reflex Confirmation*
+- **Follow-Up Observing Proposals (`ELG-1` – `ELG-37`, JWST MIRI/NIRCam, Keck/VLT/Gemini/GTC/LBT/Magellan, SPHERE/Roman, ALMA/NOEMA/VLBA, Chandra/VLA/MeerKAT/FAST):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
 
 ## Citation
 
@@ -193,7 +205,7 @@ If you use these catalogs, verification scripts, or follow-up target lists in yo
 ```bibtex
 @misc{elg2026_discoveries,
   author       = {Elghamry, Farouk},
-  title        = {The ELG Astronomical Discovery Ledger (ELG-1 through ELG-36): Multi-Archive Gaia DR4, NASA SPHEREx DR1, DESI DR1, TESS, and ZTF Verification Catalog},
+  title        = {The ELG Astronomical Discovery Ledger (ELG-1 through ELG-37): Multi-Archive Gaia DR4, NASA SPHEREx DR1, DESI DR1, TESS, and ZTF Verification Catalog},
   year         = {2026},
   month        = dec,
   howpublished = {GitHub repository and Skydex Astronomical Ledger},

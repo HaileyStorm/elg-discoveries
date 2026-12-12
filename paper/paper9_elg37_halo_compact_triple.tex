@@ -1,0 +1,36 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,hyperref}
+\title{\textbf{Paper IX: ELG-37 (\textit{Gaia} DR4 1485978179549964288 + 1485978183845369856) --- An Ancient Metal-Poor Galactic Halo Wide Hierarchical Triple (11,400 AU) Hosting a Dark $1.85\,M_\odot$ Compact Remnant With Sub-km\,s$^{-1}$ Kick Ceiling}}
+\author{Farouk Elghamry\\Independent Researcher (\texttt{https://github.com/pharaouk/elg-discoveries})}
+\date{December 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We report \textbf{ELG-37} (\textit{Gaia} DR4 \texttt{1485978179549964288} / TIC \texttt{1000902652}), a cleanly resolved $G = 19.184$ ($r = 19.14$) K4V halo subdwarf ($\mathrm{RUWE}=0.9831$, $\mathrm{gof\_al}=-0.75$, zero excess noise, 1,022 good AL CCDs) positioned $5.048''$ WNW ($\mathrm{PA}=279.0^\circ$, $11{,}399$\,AU projected at zero-point-corrected $d = 2{,}258$\,pc) of the metal-poor Galactic halo G-subdwarf \textit{Gaia} DR4 \texttt{1485978183845369856} ($b = +69.20^\circ$, $Z = +2.11$\,kpc, $[\mathrm{M/H}]=-1.04$, $[\mathrm{Fe/H}]=-1.33$, $v_{\rm tan}=250.1$\,km\,s$^{-1}$, $E(B-V)=0.0036$). The host executes a $12.94\sigma$ \textit{Gaia} DR4 astrometric orbit ($P = 1{,}765.7\pm170.3$\,d, $e=0.255$, $a_0=1.235\pm0.095$\,mas, $\mathrm{TUWE}=0.941$, $\mathrm{flags}=0$) around an unseen compact remnant. A direct 30,000-draw Keplerian Monte Carlo applying DPAC's tentative DR4 parallax bias ($-0.0550$\,mas) yields $m_2 = 1.852\,[1.391, 2.573]\,M_\odot$ ($84.9\%$ neutron star $>1.38\,M_\odot$, $15.1\%$ ultra-massive white dwarf; $3\sigma$ floor $0.851\,M_\odot$), while ruling out both a single main-sequence star ($+3.97$\,mag brighter) and an equal-mass MS+MS inner triple ($+1.26$\,mag brighter, $93.4\%$ photocenter collapse). Using the quiet tertiary as an external barycenter frame, the host's DR3 linear proper-motion drag $(-0.600, -0.661)$\,mas\,yr$^{-1}$ matches the DR4 Keplerian orbit's prediction over 2014.56--2017.41 $(-0.606, -0.588)$\,mas\,yr$^{-1}$ to $3.6^\circ$, and subtracting the DR4 orbit snaps the pair $11.2\times$ tighter to $\Delta\mu=0.0813$\,mas\,yr$^{-1}$ ($\chi^2=0.474$, $p=0.789$; empirical $3.0^\circ$ field chance alignment $P = 2.17\times10^{-8} = 1\text{ in }46.2\text{ million}$, $0/50{,}000$ shifted cones). A 100,000-trial recoil Monte Carlo yields $v_{\rm kick} < 0.96$\,km\,s$^{-1}$ (90\% CL) / $<1.13$\,km\,s$^{-1}$ (95\% CL), establishing a quiescent-collapse halo benchmark.
+\end{abstract}
+
+\section{Discovery and Halo Characterization}
+Sweeping clean \textit{Gaia} DR4 dark-companion orbits ($m_2 \ge 1.8\,M_\odot$, $\mathrm{fluxratio\_upper}\le 0.05$, $\mathrm{flags}=0$, $\mathrm{sig}\ge 10$, $\mathrm{TUWE}<1.15$) for resolved comoving tertiaries recovered \textbf{ELG-36} (\textit{Gaia}-BH7~B) and revealed a second, even tighter-odds hierarchical triple in the ancient Galactic halo: \textbf{ELG-37} (\texttt{1485978179549964288}) paired with \texttt{1485978183845369856} at $(\alpha,\delta)=(212.641616^\circ, +39.936885^\circ)$, $b=+69.20^\circ$, $E(B-V)=0.0036$. Neither star is listed in \texttt{bh\_two\_body\_orbit}, \texttt{nss\_resolved\_pair}, SIMBAD, OpenAlex, arXiv, or SkyDex.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/elg37_halo_triple_plate.png}
+\caption{Six-panel offline verification plate for ELG-37: (A) Pan-STARRS1 RGB field ($39.5''$); (B) $3.0^\circ$ (43,845-star) proper-motion VPD and $11.2\times$ DR3$\to$DR4 convergence inset; (C) external DR3--DR4 orbital reflex vector alignment ($3.6^\circ$); (D) 30,000-draw Keplerian mass posterior with DPAC parallax bias; (E) 10-band SDSS+PS1 optical SED and 2,224-epoch ZTF flatness; (F) 100,000-trial halo natal-kick survival curve.}
+\end{figure*}
+
+\section{Keplerian Mass Audit and Luminous Exclusions}
+Applying DPAC's \texttt{tentative\_parallax\_bias} ($-0.0550$\,mas) shifts $\varpi_{\rm corr} = 0.4428\pm0.0534$\,mas ($d = 2{,}258.3$\,pc, $Z=+2.11$\,kpc, $v_{\rm tan}=250.1$\,km\,s$^{-1}$). Direct 30,000-draw Monte Carlo Keplerian inversion gives $m_2 = 1.852\,[1.391, 2.573]\,M_\odot$ ($P(>1.38\,M_\odot)=84.9\%$ neutron star, $15.1\%$ ultra-massive white dwarf; $3\sigma$ floor $0.851\,M_\odot$; predicted $K_1 = 10.74$\,km\,s$^{-1}$). At $M_{G0}=+5.57$, a single $1.85\,M_\odot$ MS companion is $+3.97$\,mag brighter and an equal-mass $0.93+0.93\,M_\odot$ MS+MS pair is $+1.26$\,mag brighter while collapsing the photocenter wobble by $93.4\%$. Across 2,224 ZTF epochs over 7 years, the host is photometrically flat ($\mathrm{MAD} = 0.017\text{--}0.020$\,mag).
+
+\section{External DR3--DR4 Orbital Reflex Proof}
+Using the quiet tertiary ($\mathrm{RUWE}=0.983$) to fix the true barycentric velocity $(+0.065, -23.439)$\,mas\,yr$^{-1}$, \textit{Gaia} DR3's 34-month single-star fit to the host was dragged $(-0.600, -0.661)$\,mas\,yr$^{-1}$ ($0.893$\,mas\,yr$^{-1}$, $9.2\sigma$) with $0.239$\,mas excess noise. Propagating the DR4 Campbell orbit over J2014.563--J2017.405 predicts $(-0.606, -0.588)$\,mas\,yr$^{-1}$ ($3.6^\circ$ vector alignment) and $0.272$\,mas 1D RMS excess, while DR4's orbital subtraction collapses the pair offset by $11.2\times$ to $\Delta\mu = 0.0813$\,mas\,yr$^{-1}$ ($\chi^2=0.474$, $p=0.789$).
+
+\section{Empirical Field Odds and Natal-Kick Ceiling}
+Across 43,845 surrounding \textit{Gaia} DR4 stars ($G\le 19.68$) within $3.0^\circ$, $0/43{,}845$ match within $\Delta\mu\le 0.0813$\,mas\,yr$^{-1}$ (15 within $1.00$\,mas\,yr$^{-1}$), giving $P_{\rm chance} = 2.17\times10^{-8}$ ($1\text{ in }46{,}152{,}356$) and $0/50{,}000$ random shifted cones (even at $\Delta\mu\le 0.50$\,mas\,yr$^{-1}$). SDSS \textit{ugriz} ($u-g=0.837$ halo UV excess), PS1 \textit{grizy}, and GSP-Phot distances ($2{,}625$ vs $2{,}866$\,pc, $0.9\sigma$; parallax tension $1.21\sigma$) confirm a co-distant halo subdwarf pair. A 100,000-trial isotropic recoil Monte Carlo at $11{,}399$\,AU constrains $v_{\rm kick} < 0.96$\,km\,s$^{-1}$ (90\% CL) / $<1.13$\,km\,s$^{-1}$ (95\% CL), with $0.00\%$ survival for $v_{\rm kick}\ge 3$\,km\,s$^{-1}$.
+
+\section{Reproducibility and Follow-Up}
+All results and Fig.~1 reproduce 100\% offline via \texttt{ELG-37\_GaiaDR4\_1485978179549964288/verify\_elg37.py}. Two quadrature spectra of the host ($r=17.33$, $K_1\approx 10.7$\,km\,s$^{-1}$) and one spectrum of ELG-37 ($r=19.14$) on Keck, Gemini-N, LBT, or GTC will establish the exact companion mass and 6D halo binding.
+
+\end{document}
