@@ -1,5 +1,7 @@
 # Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Identification of Five Previously Unreported Mid-Infrared Stellar and Passive-Elliptical Anomalies (`ELG-1` through `ELG-5`)
 
+> **2026-12-13 Audit Erratum (Paper I, ELG-1 to ELG-5):** ELG-2 (offset 2.04"/3.14" unWISE onto 3.09 mJy LoTSS DR2 source; Toba+2014 SF) and ELG-3 (SDSS [N II]/H_alpha=1.18 LINER + 1.07 mJy LoTSS DR2; Toba+2014) are WITHDRAWN as passive non-AGN anomalies. ELG-1 is independently replicated at 12 um by Sahin Torlakcik (Dyson Atlas, 2.70-2.77 mJy on-star) and retained as a ~550-600 K warm debris-disk candidate (not a Dyson sphere; W4 centroid 0.97-1.45" unWISE vs 2.7" AllWISE). ELG-4 excess (~195 K, 1.8%, 0.22" W4) is reproduced; credit Chen+2020 for prior optical variability. ELG-5's 0.44% stability applies strictly to the W1 photosphere (not single-epoch 2010 W3/W4); Dyson Atlas finds W4 broadening (Delta chi^2=15.6) and MAST GALEX detects a UV source 1.87" away. SPHEREx 3.3 um PAH non-detections are ~1.2-1.6 sigma depth and not strongly constraining.
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`github.com/pharaouk`)  
 **Date:** December 10, 2026  

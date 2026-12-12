@@ -1,5 +1,7 @@
 # Paper IX: *ELG-37* (`Gaia DR4 1485978179549964288` + `1485978183845369856`) — An Ancient Metal-Poor Galactic Halo Wide Hierarchical Triple (`11,400 AU`) Hosting a Dark `1.85 M_☉` Compact Remnant With `< 1 km/s` Kick Ceiling and External DR3–DR4 Orbital Reflex Confirmation
 
+> **2026-12-13 Audit Note (Paper IX, ELG-37 Halo Wide Triple — SURVIVES):** The wide halo tertiary ELG-37 (1485978179549964288) and 3.6 deg DR3-to-DR4 orbital-reflex drag proof passed full adversarial vetting with 0 prior hits anywhere. Prior-art attribution added: the inner binary host (1485978183845369856) previously appeared 3 days earlier as one row (not discussed in prose) in Sean Russell (Zenodo 25017586, Dec 9, dr4_fgk_61_clean_lower_mass_gap.csv), who did not identify the wide tertiary. Physical notes added: a dark WD+WD inner pair (~0.9+0.9 M_sun, zero kick) is a viable alternative alongside a low-kick NS (84.9%) or massive WD (15.1%); v_kick < 0.96 km/s assumes a_init ~ a_now; Delta v_tan = 0.87 +/- 1.29 km/s is noise-dominated (consistent with 0 and < v_esc = 0.71 km/s).
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`https://github.com/pharaouk/elg-discoveries`)  
 **Date:** December 12, 2026

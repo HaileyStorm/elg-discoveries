@@ -1,25 +1,11 @@
 # ELG-1 — `Gaia DR4 1382999264817481088`
 
-**Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `ELG-1` · `Gaia DR4 1382999264817481088` · `WISEA J155337.86+402844.9`  
-**Coordinates (ICRS, J2016.0):** `RA = 238.407615°`, `Dec = +40.479216°` (`l = 64.59°`, `b = +50.36°`)  
-**Distance:** `171.79 ± 0.71 pc` (`ϖ = 5.821 ± 0.024 mas`, `RUWE = 1.012`)
+> **[CANDIDATE (INDEPENDENTLY REPLICATED AT 12 um — WARM DEBRIS DISK)]** — See [`## Audit Status & Corrections (2026-12-13)`](#audit-status--corrections-2026-12-13) below. No prior data or scripts were deleted.
 
-## Headline Verified Finding
+---
 
-A kinematically mature (`v_tan = 55.4 km/s`), UV-faint (`GALEX NUV = 2.61σ`), radio-silent (`NVSS = -1.24σ`) M2V dwarf (`Teff = 3,481 K`) exhibiting a bright `547 K` mid-infrared excess (`f_IR = 4.59%`, `W3 = 25.5σ`, `W4 = 6.1σ`) that is **astrometrically co-moving with the star** (`CatWISE2020 >21σ` proper motion; `10.43`-yr `NEOWISE-R` co-moving factor `κ = 0.978`), shows a **`ΔW2 = 0.488 mag` secular/quasi-periodic mid-IR surge (`σ_W2 = 0.1248 mag`, `8.8×` the `0.0141 mag` median of 22 all-sky red control stars)** while optical ZTF `zr` remains flat (`MAD = 0.0160 mag`), and displays a live `104`-channel **NASA SPHEREx DR1 (`0.75–5.01 μm`)** rising excess (`F(W2)/F(W1) = 0.831`). Zero background galaxies appear in `DECam Legacy DR10` (`P_chance = 1 in 820,000` within `0.5"`).
+## Audit Status & Corrections (2026-12-13)
 
-- **Primary astrophysical hypothesis:** Episodic inner-zone (`~0.08–0.15 AU`) giant-impact / extreme debris-disk dust condensation and evolution around an older field M dwarf.
-- **Decisive follow-up test:** JWST MIRI `5–28 μm` spectroscopy (silicate features at `9.7/18 μm` vs. smooth thermal continuum) and Keck/LRS optical spectroscopy (`Hα`, `Li I 6708 Å`).
-
-## Verification Plate
-
-![ELG-1 Verification Plate](figures/elg1_verification_plate.png)
-
-## Reproduce Offline
-
-```bash
-python3 verify_elg1.py
-```
-
-Reads only the frozen public-archive files in `data/` and `../shared_controls/allwise_red_controls_neowise.csv`, prints the full statistical ledger, and regenerates `figures/elg1_verification_plate.png`.
+- **Independent 12 um replication:** Sahin Torlakcik (`Dyson Atlas`, SkyDex follow-up) independently fitted the WISE PSF at Gaia DR4 `1382999264817481088` and confirmed a compact `12 um` (`W3`) excess on-star (`2.77 +/- 0.19` and `2.70 +/- 0.19 mJy` vs `0.51-0.73 mJy` stellar photosphere; `12/20` fits `> 3 sigma` even with an extended background component; M8 Position `-2.13` / Morphology `-1.33` raise no alert).
+- **W4 centroid & physical interpretation:** Live unWISE FITS images measure `W3` (`47 sigma`) at `0.05"-0.12"` and `W4` at `0.97"-1.45"` (vs `2.7"` in AllWISE), and Dyson Atlas notes `W4` extended-component competition (`3.09 / 6.83 mJy`). A `~550-600 K` warm debris disk / post-collision dust cloud is the natural leading reading (not a Dyson sphere).
+- **SPHEREx 3.3 um PAH depth caveat:** Even if all `22 um` flux came from star-forming dust, the expected `3.3 um` PAH feature would sit only `~1.2 sigma` above SPHEREx DR1 noise, so the PAH non-detection is not strongly constraining by itself.

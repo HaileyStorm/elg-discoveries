@@ -1,5 +1,7 @@
 # Paper X: Eight Uncataloged Matched-Redshift Gravitationally Lensed and Compact Dual Quasars Discovered in Gaia DR4 (`ELG-38` through `ELG-45`)
 
+> **2026-12-13 Audit Revision (Paper X, ELG-38 to ELG-45 — BP/RP BLENDING & PS1 AUDIT):** ELG-38 (1.284") has severe 3.5x2.1" Gaia BP/RP prism blending (C=2.090/2.672, C*=+0.91/+1.49): prior claims of an 'independent 4-decimal redshift lock' and 'achromatic BP-RP' are RETRACTED (z_A=0.9314 & z_B=0.9319 share one blended spectrum). Image A's G-band range (1.06m > 0.57m AC-blend cap) confirms real AGN variability, whereas Image B (0.56m < 0.98m AC cap, harm=0.291) requires slit spectroscopy. All 7 pairs ELG-39..45 (2.41-5.16") lie strictly outside the 2.1" AC G window (14/14 unblended G-band AGN variability 0.21-1.02m; 6/6 northern pairs resolved in MAST PS1 DR2; ELG-39 5.16" unblended and ELG-42 identical PS1 g-r=+0.16/+0.17 are standouts). Disclosures added: single-trial 2.5 deg P_z is a local density benchmark (not all-sky look-elsewhere); 1 component per pair appeared in Gaia DR3 qsocand; ELG-45 Image A is in Milliquas v8; ELG-40 B is dust-reddened; ELG-43 has elevated C=1.65/1.55 (twin 1.0m G var); ELG-44 has faint-BP C=0.63 and slightly extended B; unrelated offset CatWISE stars on ELG-42/44 removed.
+
 **Author:** Farouk Elghamry  
 **Date:** December 12, 2026  
 

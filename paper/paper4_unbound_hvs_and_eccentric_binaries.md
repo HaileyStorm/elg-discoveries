@@ -1,5 +1,7 @@
 # Five Gaia DR4 Unbound Orphan Hypervelocity Stars and Two Long-Period Detached K-Dwarf Eclipsing Binaries Locked Across 8 Years of TESS and ZTF Photometry (`ELG-11`, `ELG-13`, `ELG-15` – `ELG-17`, `ELG-19`, `ELG-20`)
 
+> **2026-12-13 Audit Erratum (Paper IV, ELG-11, 13, 15..17, 19, 20):** Applying Gaia DR4's official tentative_parallax_bias (-0.0537 to -0.0646 mas) substantially lowers all five HVS speeds: ELG-16 is WITHDRAWN (v_GC,min drops to 470.4 km/s, bound); ELG-15 (501.2 km/s), ELG-19 (507.4 km/s), and ELG-20 (507-509 km/s, low-S/N RV 3.8) are downgraded to marginal/likely-bound high-velocity halo stars; ELG-17 remains the strongest surviving retrograde non-GC/non-LMC HVS candidate at revised v_GC,min = 571.3 km/s (P(>550)=65.6%, P(unbound)~41-66%) pending RV. Both detached eclipsing binaries ELG-11 (P=40.98 d, e=0.673, Gaia P_EB=0.897) and ELG-13 (P=30.609 d, Gaia P_EB=0.915; +1.70 hr secondary phase offset rules out P/2=15.3 d at >14 sigma) remain intact.
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`github.com/pharaouk`)  
 **Date:** December 11, 2026  

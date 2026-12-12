@@ -1,19 +1,10 @@
 # ELG-25 & ELG-26 — Two `< 25 pc` Gaia DR4 `JerkColour` Dark-Companion M-Dwarfs (`batch_count: 2`)
 
-**Author:** Farouk Elghamry (`@pharaouk`)  
-**Skydex Ledger (Batched Catalog Page):** `https://skydex.org/elg-25-j103239`  
-**Objects:**
-- **`ELG-25` (`PM J10326-5255` / `Gaia DR4 5357217647259627648`):** `24.71 pc` (`80.6 ly`), `441.1σ` `JerkColour`, `ΔM_K = +0.054 mag`, `M_2 ~ 50 M_Jup` at `0.132"` (`3.25 AU`).
-- **`ELG-26` (`SCR J0723-8015` / `Gaia DR4 5207997014358306816`):** `16.32 pc` (`53.2 ly`), `456.2σ` `JerkColour`, `ΔM_K = +0.269 mag`, `M_2 ~ 65 M_Jup` at `0.294"` (`4.79 AU`).
+> **[MIXED BATCH: ELG-25 REVISED CANDIDATE (NOT A LOWER LIMIT) · ELG-26 WITHDRAWN (KNOWN BINARY VRIJMOET+2020, 2022)]** — See [`## Audit Status & Corrections (2026-12-13)`](#audit-status--corrections-2026-12-13) below. No prior data or scripts were deleted.
 
-## Offline Verification
+---
 
-```bash
-python3 ELG-25_26_Nearby_25pc_JerkColour_Companions/verify_elg25_26.py
-```
+## Audit Status & Corrections (2026-12-13)
 
-### Package Contents
-- `verify_elg25_26.py` — Standalone offline verification script (recomputes `JerkColour` kinematics, DR3→DR4 proper-motion lock, `M_K` single-star ridge check, validates `catalog.csv`, and regenerates the 4-panel plate).
-- `data/elg-25-j103239_bundle.json` & `data/catalog.csv` — Frozen public Gaia DR4, Gaia DR3, 2MASS, and AllWISE catalog bundle.
-- `assets/elg25_cutout.webp` & `assets/elg26_cutout.webp` — SkyMapper DR4 color cutouts.
-- `figures/elg25_26_verification_plate.png` — 4-panel offline verification plate.
+- **`ELG-26` (`SCR J0723-8015`) WITHDRAWN as a new discovery:** Previously published as the known RECONS astrometric binary **`SCR 0723-8015 AB`** (**Vrijmoet et al. 2020, 2022**).
+- **`ELG-25` (`PM J10326-5255`) REVISED:** Retracts `'greater than or equal to 50.3 M_Jup'` lower-limit framing — `50.3 M_Jup` is a single-period mass estimate at characteristic period `P ~ 14.3 yr` (`|j|/|a|`), whereas implied companion mass spans `~10 M_Jup` (`P = 5 yr`) to `~204 M_Jup` (`P = 30 yr`). Credits **Gaia DR3 acceleration solution (2022)** for prior detection of orbital curvature; Gaia DR4 `JerkColour` (`441 sigma`) remains a real nearby accelerating M-dwarf candidate.

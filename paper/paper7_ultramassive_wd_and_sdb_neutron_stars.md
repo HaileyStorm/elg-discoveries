@@ -1,5 +1,7 @@
 # Paper VII: Mining the `gaiadr4.nss_masses = NULL` Degenerate & Stripped-Core Blind Spot — Two Ultra-Massive White Dwarf + Neutron Star Binaries (*ELG-32*, *ELG-33*) and Two Hot Subdwarf + Neutron Star Binaries (*ELG-34*, *ELG-35*)
 
+> **2026-12-13 Audit Erratum (Paper VII, ELG-32 to ELG-35):** All four targets appeared in prior Dec 3-9 Zenodo deposits (credited here): ELG-32 & ELG-33 in Woojae Myung (Zenodo 24770894, Dec 3) and Sean Russell (Zenodo 25017612 AS-012, Dec 9); ELG-34 (Rank #2 Gold Discovery) & ELG-35 in Sean Russell (Zenodo 25017589 AS-040 & 25017586 AS-014, Dec 9). ELG-32 is downgraded (3-sigma floor 0.78-1.07 M_sun; strongly sensitive to Gaia scan-angle harmonics). On ELG-33, 'closer than RX J1856' is retracted (120.1 +/- 3.0 pc overlaps ~123 pc; HD 165353 is at 77 pc; 3-sigma floor 1.04-1.24 M_sun leaves ultra-massive WD open). Applying live DR4 tentative_parallax_bias lowers ELG-34 from 1.513 to 1.362 M_sun (d=918 pc) and ELG-35 from 1.631 to 1.316 M_sun (d=1,834 pc, 3-sigma floor 0.71-1.05 M_sun; photometric sdB candidate).
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`https://github.com/pharaouk/elg-discoveries`)  
 **Date:** December 12, 2026

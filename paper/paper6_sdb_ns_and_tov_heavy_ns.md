@@ -1,5 +1,7 @@
 # Paper VI: Raw Gaia DR4 Astrometry Uncovers a $123\sigma$ Hot Subdwarf + Dark Chandrasekhar-Limit Companion (*ELG-28*) and Three Heavy Neutron-Star Binaries (*ELG-29*–*ELG-31*)
 
+> **2026-12-13 Audit Erratum (Paper VI, ELG-28 to ELG-31):** ELG-29 is WITHDRAWN: direct refit of our frozen 637-CCD epoch astrometry confirms a 475.5 d ordinary M-dwarf orbit (M_2=0.38 M_sun) beats 79.9 d by Delta chi^2 = 19.5 (prior Fowdar/Srivastava/Russell). ELG-28 (EC 21292-5934) was reported 3 days earlier as Rank #4 Gold Discovery by Sean Russell (Zenodo 25017589 AS-040 & 25017586, Dec 9), and DR4 tentative_parallax_bias (-0.0672 mas) lowers its mass from 1.431 to 1.274 M_sun (d=849 pc, massive-WD/NS boundary). ELG-30 survives as a massive-WD/NS candidate (3-sigma floor 0.82-1.32 M_sun; prior Fowdar/Stahl/Srivastava/Russell). ELG-31's orbit is unclosed (P=1,764-2,903 d, 3-sigma floor 0.57-0.90 M_sun; prior Srivastava 8,094-row dump & Russell 61-row CSV).
+
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Date:** December 12, 2026  
 **Repository:** [https://github.com/pharaouk/elg-discoveries](https://github.com/pharaouk/elg-discoveries) (`ELG-28` through `ELG-31`)

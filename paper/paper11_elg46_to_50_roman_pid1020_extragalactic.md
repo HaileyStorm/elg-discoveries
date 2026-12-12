@@ -1,5 +1,7 @@
 # Paper XI: Five Optically Dark, Little Red Dot, and High-Redshift Dropout Extragalactic Discoveries in Ultra-Deep 7-Band Roman Space Telescope (`PID 1020`) Imaging (`ELG-46` through `ELG-50`)
 
+> **2026-12-13 RECLASSIFICATION ERRATUM (Paper XI, ELG-46 to ELG-50 — DUSTY BALMER-BREAK GALAXIES):** All 5 Roman PID 1020 sources are confirmed 100% real (0.017-0.036" multi-band centroid lock; ELG-46 L2 dither confirmed) with 0 prior counterparts (including Dec 12 Zenodo Roman Breaker Monitor 25126106). However, all z~10 LBG and V-shaped LRD headline classifications are RETRACTED after re-fitting with a strictly physical D4000<=4.0 Balmer-break + Calzetti dust grid: ELG-46 (beta=+0.87, phys LBG rejected chi^2=36.8 vs dusty 4.38) -> optically dark z~2.1-2.7 dusty Balmer-break galaxy; ELG-47 (spurious Delta chi^2=+18.1 retracted; phys dusty chi^2=7.37 beats blue LBG 8.45; extreme red beta=-0.4 z~9.8 M_UV=-23.9 r_50=0.35" retained only as low-prior secondary) -> bright z~1.9-2.4 dusty Balmer-break galaxy; ELG-48 (own V-LRD fit failed chi^2=170.6; 0 CatWISE/VHS hits) -> compact 133-sigma z~3.95 Balmer-break galaxy / obscured AGN (chi^2=7.41); ELG-49 -> retained as resolved 0.4" z~2.45 dusty merger (F087 3.2 sigma marginal); ELG-50 (own V-LRD fit failed chi^2=75.1, 0 UV) -> heavily reddened z~2.2 compact dusty galaxy / red AGN (chi^2=4.52).
+
 **Author:** Farouk Elghamry  
 **Date:** December 12, 2026  
 

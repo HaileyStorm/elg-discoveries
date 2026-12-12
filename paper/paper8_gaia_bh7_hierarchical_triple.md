@@ -1,5 +1,7 @@
 # Paper VIII: *ELG-36* (*Gaia-BH7 B*) — A Wide `12,000 AU` Comoving Hierarchical Tertiary Around the Confirmed `14.30 M_☉` Dormant Black Hole *Gaia-BH7* and a Direct `< 1.6 km/s` Limit on Black-Hole Natal Kicks
 
+> **2026-12-13 Audit Note (Paper VIII, ELG-36 / Gaia-BH7 B — SURVIVES):** Adversarial audit confirmed 0 prior hits in El-Badry+2021, all Dec 3-9 Zenodo dumps, arXiv, SIMBAD, OpenAlex, and SkyDex, and exact live DR4 tentative_parallax_bias (-0.05721 / -0.04899 mas) and blended=0. Two caveats are highlighted explicitly: (1) v_kick < 1.59 km/s (90% CL) assumes no major orbital expansion (a_init ~ a_now, Delta M = 0); (2) ELG-36 retains a +2.17 sigma bias-corrected parallax offset pending 1-night optical RV confirmation.
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`https://github.com/pharaouk/elg-discoveries`)  
 **Date:** December 12, 2026

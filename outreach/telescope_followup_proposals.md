@@ -1,8 +1,18 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-37`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-50` — 2026-12-13 Triaged)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
-**Date:** December 12, 2026
+**Date:** December 13, 2026 (Triaged after full 50-object audit)
+
+> **2026-12-13 Target Triage Update (`ELG-1` through `ELG-50`):** Following independent community follow-ups and our full 50-object audit:
+> - **Removed from active observing proposals (10 withdrawn targets):** `ELG-2`, `ELG-3`, `ELG-6`, `ELG-10`, `ELG-12`, `ELG-14`, `ELG-16`, `ELG-26`, `ELG-27` *(note: if anyone tests `ELG-27`'s `89.5 d` vs `1,363 d` degeneracy, Rohan Bhatt recommends 3 spectra spaced ~4 weeks apart)*, and `ELG-29`.
+> - **Updated top observing priorities (`ELG-1`–`ELG-50`):**
+>   1. **`ELG-36` (`Gaia-BH7 B`, `r = 19.57`):** 1-night `20–30 min` optical RV (`Keck/DEIMOS` or `LRIS`, `Gemini-N/GMOS`, `GTC/OSIRIS+`) to lock 6D binding around the `14.30 M_☉` BH `Gaia-BH7`.
+>   2. **`ELG-37` (`1485978183845369856` + `1485978179549964288`, `r = 17.33 / 19.14`):** 2 host RVs (`K_1 ≈ 10.7 km/s`, NS vs massive WD / `WD+WD`) + 1 tertiary RV for 6D halo-triple confirmation.
+>   3. **`ELG-21`, `ELG-23`, `ELG-24`, `ELG-7`, `ELG-8`, `ELG-9`, `ELG-28`, `ELG-33`:** Confirmed/surviving dark compact-companion binaries (`ELG-23` periastron whip `~2027-05/06`; `ELG-7/8/9` bias-corrected `K_1 = 28/32/14 km/s`).
+>   4. **`ELG-17` (`v_GC,min = 571.3 km/s` post-bias):** Single medium-resolution RV to test Galactic escape.
+>   5. **`ELG-38`, `ELG-39`, `ELG-42`, `ELG-43` (Wave 12 Lensed / Dual Quasars):** Long-slit optical spectroscopy (`PA = 322.7°` on `ELG-38` to resolve `1.284"` blended `BP/RP`; `ELG-39` `5.16"` `z=2.634`; `ELG-42` `2.67"` identical-color lens; `ELG-43` twin `1.0m` variable pair).
+>   6. **`ELG-46`–`ELG-50` (Wave 13 Roman `PID 1020`):** `JWST/NIRSpec` PRISM or Roman GRISM (`ELG-48` `133σ` `F213=21.99` compact `z~4` Balmer-break / obscured AGN; `ELG-47` to test dusty `z~2.2` vs low-prior red `z~9.8`).
 
 ---
 

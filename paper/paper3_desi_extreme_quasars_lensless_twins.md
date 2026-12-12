@@ -1,5 +1,7 @@
 # Wide-Separation Lensless DESI DR1 Quasar Twins and Redrock-Failure Rescues of Extreme Dust-Reddened Radio and Four-Trough LoBAL Quasars (`ELG-10`, `ELG-12`, `ELG-14`, `ELG-18`)
 
+> **2026-12-13 Audit Erratum (Paper III, ELG-10, 12, 14, 18):** ELG-10 and ELG-12 are WITHDRAWN as new discoveries / identical lensless twins: both are previously cataloged in Jing et al. (2025, arXiv:2505.03103, 1,220 DESI DR1 quasar pairs; primaries in SDSS DR16Q/Milliquas v8), and mismatched C IV line widths (1,670 vs 4,060 km/s; 4,470 vs 1,115 km/s) show distinct physical dual quasars. ELG-14 is WITHDRAWN as a new discovery / CSS quasar: already published in the DESI DR1 quasar catalog (2025) at z=2.0726, and beam-matched NVSS/VLASS spectral index (-0.73 to -0.85) does not support the CSS class. ELG-18 is revised to a classification revision: already in DESI DR1 at z=1.904 (BI_CIV = 4,040 km/s), retaining strictly the 4-trough LoBAL characterization.
+
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`github.com/pharaouk`)  
 **Date:** December 11, 2026  

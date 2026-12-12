@@ -1,17 +1,10 @@
 # ELG-24 (`Gaia DR4 1523197786317099008`)
 
-**Author:** Farouk Elghamry (`@pharaouk`)  
-**Skydex Ledger:** `https://skydex.org/elg-24-j130950`  
-**Discovery Class:** Zero-jitter North Galactic Pole metal-poor K-subdwarf + dark 1.34 M_sun Chandrasekhar-edge compact remnant (e = 0.858, q = 2.32 double kill-test)
+> **[INDEPENDENTLY CONFIRMED CANDIDATE (MATHUR EPOCH REFIT: TRUE HALO DARK COMPANION)]** — See [`## Audit Status & Corrections (2026-12-13)`](#audit-status--corrections-2026-12-13) below. No prior data or scripts were deleted.
 
-## Offline Verification
+---
 
-```bash
-python3 ELG-24_GaiaDR4_1523197786317099008/verify_elg24.py
-```
+## Audit Status & Corrections (2026-12-13)
 
-### Package Contents
-- `verify_elg24.py` — Standalone offline verification script (recomputes orbital mechanics, radial-velocity whip, and single-MS / MS+MS triple photometric + photocenter exclusion margins, and regenerates the 4-panel verification plate).
-- `data/elg-24-j130950_bundle.json` — Frozen public Gaia DR4, Gaia DR3, 2MASS, AllWISE, and multi-wavelength catalog shield bundle.
-- `assets/cutout.webp` — Pan-STARRS1 `gri` color cutout (`36"`, North up, East left).
-- `figures/elg24_verification_plate.png` — 4-panel offline verification plate.
+- **Independent raw-epoch confirmation (Varun Mathur SkyDex follow-up):** Raw Gaia DR4 epoch astrometry (`92` transits) confirms a real 7-year orbit (`P = 2,589 d, e = 0.851, a_0 = 5.68 mas`; polynomial trends lose by `Delta BIC >= 2,683`), confirms the **Gaia-Enceladus halo orbit (`Toomre = 342 km/s`)**, and confirms the companion is dark (`best M_2 = 1.35 M_sun`, DR4 bias-corrected `3 sigma` floor **`1.13 M_sun`** — white dwarf / neutron star boundary).
+- **Additional archival data:** LAMOST LRS measures `[Fe/H] = -1.80 +/- 0.13` and `RV = -155.9 +/- 8.8 km/s` (`2017-04-14`); DR4 `tentative_parallax_bias = -0.0601 mas` (`plx_corr = 1.788 mas`).

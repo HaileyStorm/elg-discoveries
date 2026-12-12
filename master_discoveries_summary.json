@@ -1,5 +1,5 @@
 {
-  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-36)",
+  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-50 \u2014 2026-12-13 Audited Ledger)",
   "author": "Farouk Elghamry (@pharaouk)",
   "date": "2026-12-12",
   "red_controls_file": "shared_controls/allwise_red_controls_neowise.csv",
@@ -276,7 +276,8 @@
             "detail": 0
           }
         }
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-2": {
       "target": {
@@ -496,7 +497,8 @@
           }
         },
         "gaia_dr4": {}
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-3": {
       "target": {
@@ -716,7 +718,8 @@
           }
         },
         "gaia_dr4": {}
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-4": {
       "target": {
@@ -1021,7 +1024,8 @@
         "ztf_n_deep_dips": 1,
         "r_ztf_neowise_mag": 0.81,
         "simbad_15arcsec": "NONE_WITHIN_15ARCSEC"
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-5": {
       "target": {
@@ -1336,7 +1340,8 @@
         "ztf_n_deep_dips": 0,
         "r_ztf_neowise_mag": null,
         "simbad_15arcsec": "NONE_WITHIN_15ARCSEC"
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-6": {
       "designation": "ELG-6",
@@ -1484,7 +1489,8 @@
             "n": 0
           }
         }
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-7": {
       "designation": "ELG-7",
@@ -1829,7 +1835,8 @@
             "n": 0
           }
         }
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-8": {
       "designation": "ELG-8",
@@ -1977,7 +1984,8 @@
             "n": 0
           }
         }
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-9": {
       "designation": "ELG-9",
@@ -2249,7 +2257,8 @@
             "n": 0
           }
         }
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-10": {
       "designation": "ELG-10",
@@ -2300,7 +2309,8 @@
         "OpenAlex": 0,
         "Zenodo": 0,
         "arXiv": 0
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-11": {
       "designation": "ELG-11",
@@ -2377,7 +2387,8 @@
         "OpenAlex": 0,
         "Zenodo": 0,
         "arXiv": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-12": {
       "designation": "ELG-12",
@@ -2438,7 +2449,8 @@
         "OpenAlex": 0,
         "Zenodo": 0,
         "arXiv": 0
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-13": {
       "designation": "ELG-13",
@@ -2500,7 +2512,8 @@
         "OpenAlex": 0,
         "Zenodo": 0,
         "arXiv": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-14": {
       "designation": "ELG-14",
@@ -2621,7 +2634,8 @@
         "OpenAlex": 0,
         "arXiv": 0,
         "Zenodo": 0
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-15": {
       "designation": "ELG-15",
@@ -2670,7 +2684,8 @@
         "OpenAlex": 0,
         "arXiv": 0,
         "Zenodo": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-16": {
       "designation": "ELG-16",
@@ -2719,7 +2734,8 @@
         "OpenAlex": 0,
         "arXiv": 0,
         "Zenodo": 0
-      }
+      },
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-17": {
       "designation": "ELG-17",
@@ -2770,7 +2786,8 @@
         "OpenAlex": 0,
         "arXiv": 0,
         "Zenodo": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-18": {
       "designation": "ELG-18",
@@ -2871,7 +2888,8 @@
         "OpenAlex": 0,
         "arXiv": 0,
         "Zenodo": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-19": {
       "designation": "ELG-19",
@@ -2904,7 +2922,8 @@
         "arxiv": 0,
         "zenodo": 0,
         "skydex": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-20": {
       "designation": "ELG-20",
@@ -2936,7 +2955,8 @@
         "arxiv": 0,
         "zenodo": 0,
         "skydex": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-21": {
       "designation": "ELG-21",
@@ -2970,7 +2990,8 @@
         "arxiv": 0,
         "zenodo": 0,
         "skydex": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-22": {
       "designation": "ELG-22",
@@ -3003,7 +3024,8 @@
         "arxiv": 0,
         "zenodo": 0,
         "skydex": 0
-      }
+      },
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-23": {
       "target": {
@@ -3024,7 +3046,8 @@
       "m2_ci": [
         1.2002387,
         1.2996762
-      ]
+      ],
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-24": {
       "target": {
@@ -3045,7 +3068,8 @@
       "m2_ci": [
         1.2637722,
         1.4172329
-      ]
+      ],
+      "audit_status_2026_12_13": "candidate_survivor"
     },
     "ELG-27": {
       "target": {
@@ -3066,7 +3090,8 @@
       "m2_ci": [
         2.1963944,
         3.0209537
-      ]
+      ],
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-25": {
       "target": {
@@ -3080,7 +3105,8 @@
       },
       "d_pc": 24.71,
       "jerk_sig": 441.10904,
-      "dark_M2_min_Mjup": 50.3
+      "dark_M2_min_Mjup": 50.3,
+      "audit_status_2026_12_13": "candidate_reclassified"
     },
     "ELG-26": {
       "target": {
@@ -3094,7 +3120,8 @@
       },
       "d_pc": 16.32,
       "jerk_sig": 456.18213,
-      "dark_M2_min_Mjup": 64.9
+      "dark_M2_min_Mjup": 64.9,
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-28": {
       "target": {
@@ -3109,7 +3136,8 @@
       "period_d": 1339.2881314588462,
       "eccentricity": 0.1100958174700996,
       "significance": 123.230064,
-      "m2_min_msun": 1.431
+      "m2_min_msun": 1.431,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-29": {
       "target": {
@@ -3124,7 +3152,8 @@
       "period_d": 79.92740511129436,
       "eccentricity": 0.016300016846325482,
       "significance": 12.878011,
-      "m2_msun": 2.0606246
+      "m2_msun": 2.0606246,
+      "audit_status_2026_12_13": "withdrawn"
     },
     "ELG-30": {
       "target": {
@@ -3139,7 +3168,8 @@
       "period_d": 1024.3520851951507,
       "eccentricity": 0.05712090607262659,
       "significance": 21.42427,
-      "m2_msun": 1.8806827
+      "m2_msun": 1.8806827,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-31": {
       "target": {
@@ -3154,7 +3184,8 @@
       "period_d": 2265.7075823523655,
       "eccentricity": 0.7865864563390392,
       "significance": 13.944438,
-      "m2_msun": 1.8600254
+      "m2_msun": 1.8600254,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-32": {
       "target": {
@@ -3170,7 +3201,8 @@
       "eccentricity": 0.518,
       "significance": 9.8,
       "m1_msun": 1.214,
-      "m2_msun": 1.905
+      "m2_msun": 1.905,
+      "audit_status_2026_12_13": "candidate_reclassified"
     },
     "ELG-33": {
       "target": {
@@ -3186,7 +3218,8 @@
       "eccentricity": 0.379,
       "significance": 20.9,
       "m1_msun": 1.032,
-      "m2_msun": 1.558
+      "m2_msun": 1.558,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-34": {
       "target": {
@@ -3202,7 +3235,8 @@
       "eccentricity": 0.035,
       "significance": 59.6,
       "m1_msun": 0.47,
-      "m2_msun": 1.511
+      "m2_msun": 1.511,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-35": {
       "target": {
@@ -3218,7 +3252,8 @@
       "eccentricity": 0.105,
       "significance": 26.5,
       "m1_msun": 0.47,
-      "m2_msun": 1.625
+      "m2_msun": 1.625,
+      "audit_status_2026_12_13": "candidate_revised"
     },
     "ELG-36": {
       "target": {
@@ -3238,7 +3273,71 @@
       },
       "headline": "Wide 11,981 AU K5-K6V hierarchical tertiary orbiting the confirmed 14.305 M_sun dormant black hole Gaia-BH7 (Delta_mu=0.112 mas/yr, chi2=1.75, P_chance=1 in 202,544, 0/50k shifted cones, 14.1-sig 7-band SED distance lock, v_kick < 1.59 km/s at 90% CL)",
       "paper": "Paper VIII (paper/paper8_gaia_bh7_hierarchical_triple.md)",
-      "verifier": "ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py"
+      "verifier": "ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py",
+      "audit_status_2026_12_13": "candidate_survivor"
     }
+  },
+  "audit_date": "2026-12-13",
+  "audit_summary_2026_12_13": {
+    "total_objects": 50,
+    "deleted": 0,
+    "withdrawn_in_place": [
+      "ELG-2",
+      "ELG-3",
+      "ELG-6",
+      "ELG-10",
+      "ELG-12",
+      "ELG-14",
+      "ELG-16",
+      "ELG-26",
+      "ELG-27",
+      "ELG-29"
+    ],
+    "reclassified_or_reframed": [
+      "ELG-25",
+      "ELG-32",
+      "ELG-38",
+      "ELG-46",
+      "ELG-47",
+      "ELG-48",
+      "ELG-50"
+    ],
+    "revised_prior_art_or_bias": [
+      "ELG-5",
+      "ELG-7",
+      "ELG-8",
+      "ELG-9",
+      "ELG-15",
+      "ELG-17",
+      "ELG-18",
+      "ELG-19",
+      "ELG-20",
+      "ELG-23",
+      "ELG-28",
+      "ELG-30",
+      "ELG-31",
+      "ELG-33",
+      "ELG-34",
+      "ELG-35"
+    ],
+    "strong_or_confirmed_survivors": [
+      "ELG-1",
+      "ELG-4",
+      "ELG-11",
+      "ELG-13",
+      "ELG-21",
+      "ELG-22",
+      "ELG-24",
+      "ELG-36",
+      "ELG-37",
+      "ELG-39",
+      "ELG-40",
+      "ELG-41",
+      "ELG-42",
+      "ELG-43",
+      "ELG-44",
+      "ELG-45",
+      "ELG-49"
+    ]
   }
 }

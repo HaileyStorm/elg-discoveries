@@ -1,5 +1,7 @@
 # Paper V: An Unindexed 2.57 $M_\odot$ Lower-Mass-Gap Black Hole Candidate Orbiting a Quiet Field G-Dwarf in Gaia DR4 (*ELG-27* / Gaia DR4 4757064961993784576)
 
+> **2026-12-13 WITHDRAWAL ERRATUM (Paper V, ELG-27):** ELG-27 is WITHDRAWN as a lower-mass-gap black hole candidate (retained in repo for transparency). It fails ESA's scan-angle harmonic cut (astro_scanangle_ampl35_over_error = 11.54 > 5 for P < 1 yr). Both our raw 618-CCD refit and Rohan Bhatt's SkyDex follow-up (#902) show the 89.54 d orbit (~2.6 M_sun) ties a 1,363.4 d scan-law beat alias (M_2 ~ 0.19-0.21 M_sun M-dwarf) within Delta chi^2 = 0.39-0.68 on all 618 CCDs (3-sigma floor 0.11-0.16 M_sun; note MAD outlier clipping favors 89.54 d by Delta chi^2 = +5.35 to +7.67, while adding 3rd/5th scan harmonics shifts M_2 to 1.60 M_sun). The 4.78 sigma RVS smearing claim is retracted (all epoch RVs invalid; actual smearing ~2 sigma). Prior exclusions/flags credited: Fowdar (24819951, excluded on ampl35), ethanrjames3-afk (24810179), Srivastava (24886963), and Sean Russell (25017586, in_alias_band=True). Three optical spectra ~4 weeks apart (Rohan Bhatt) would settle the period degeneracy definitively.
+
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Date:** December 12, 2026  
 **Repository:** [https://github.com/pharaouk/elg-discoveries](https://github.com/pharaouk/elg-discoveries) (`ELG-27_GaiaDR4_4757064961993784576`)
