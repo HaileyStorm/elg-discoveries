@@ -1,10 +1,10 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-37`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-50`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Release Date:** December 12, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for thirty-seven previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY` and `MEAN_SPECTRUM_RVS`), **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for fifty previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY`, `MEAN_SPECTRUM_RVS`, `grav_lens_component`, and `qso_candidates`), **Nancy Grace Roman Space Telescope (`PID 1020`, 7-band `F062`–`F213` WFI raw science pixels & `L2` dithers)**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
 
 ---
 
@@ -116,6 +116,23 @@ This repository provides **100% offline-reproducible verification scripts, froze
 | Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-12) | Offline Verification |
 |---|---|---|---|---|
 | **[`ELG-37`](ELG-37_GaiaDR4_1485978179549964288/)** | `Gaia DR4 1485978179549964288` + `1485978183845369856` (`TIC 1000902652` / `1000902653`) · `212.63981°, +39.93710°` (`b = +69.2°`, Boötes / NGP) | **Ancient metal-poor halo (`[M/H] = -1.04`, `250 km/s`) `11,399 AU` wide triple hosting a dark `1.85 M_☉` compact remnant** | **`5.048″` WNW = `11,399 AU` K4V halo tertiary (`RUWE = 0.983`, `1,022` CCDs)** locked to inner `P = 1,765.7 d` (`12.94σ`, `TUWE = 0.941`, `flags = 0`) dark remnant (**DPAC-biased `m_2 = 1.852 [1.391, 2.573] M_☉`, `84.9%` NS / `15.1%` ultra-massive WD**; 1-MS `+3.97m` & MS+MS `+1.26m` / `93.4%` wobble collapse killed); **external DR3→DR4 orbital-reflex proof matches predicted drag to `3.6°` (`0.239` vs `0.272 mas` excess noise) & snaps pair `11.2×` tighter to `Δμ = 0.0813 mas/yr` (`χ² = 0.474`, `p = 0.789`)**; **`3.0°` (`43,845`-star) empirical `P_chance = 1 in 46,152,356` (`0/50,000` shifted cones)**; 10-band SDSS+PS1 SED & `2,224` flat ZTF epochs (`MAD = 0.017–0.020m`); **`v_kick < 0.96 km/s` (`90%` CL) / `< 1.13 km/s` (`95%` CL)** (`0% ≥ 3 km/s`); `0` archive hits | `python3 ELG-37_GaiaDR4_1485978179549964288/verify_elg37.py` |
+
+---
+
+## Wave 12 — Eight Uncataloged Gaia DR4 Matched-Redshift Gravitationally Lensed / Compact Dual Quasars (`ELG-38` – `ELG-45`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-12) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-38`](ELG-38_GaiaDR4_1144725646149849600/)** | `J094605.4+812320.7` (`Gaia DR4 1144725646149849600` + `1144725641860316160`) · `146.52293°, +81.38909°` (`b = +32.9°`, Draco) | **Ultra-compact `1.284"` matched-`z` twin quasar (`z = 0.9317`)** | **Four-decimal-place independent Gaia DR4 BP/RP redshift lock (`z = 0.9314 / 0.9319`, `|Δz| = 0.0005`)**; both images stationary (`PM < 1.8σ`, `plx < 1.5σ`), `P_QSO = 0.9998 / 0.9643`, both `AGN`-variable, achromatic `BP - RP = 0.571 / 0.504` (`Δ = 0.067m`), `CatWISE W1 - W2 = +0.78`; **empirical `2.5°` field odds `P = 4.51 × 10⁻⁷` (`1 in 2.22M`)**; `σ_v = 208.0 km/s` (`log10 M_E = 11.03`) SIE lens or `10.1 kpc` dual SMBH; `0` hits across SIMBAD (`15,494` lenses), NED, 9 VizieR lens catalogs, Milliquas, arXiv, OpenAlex, SkyDex | `python3 ELG-38_GaiaDR4_1144725646149849600/verify_elg38.py` |
+| **[`ELG-39` – `ELG-45`](ELG-39_to_45_GaiaDR4_MatchedZ_Quasar_Pairs/)** *(batch, `N = 7`, unique IDs)* | `J2211-2908` (`ELG-39`), `J0004-2628` (`ELG-40`), `J2345-0908` (`ELG-41`), `J0342-0606` (`ELG-42`), `J1158-3505` (`ELG-43`), `J1514-1857` (`ELG-44`), `J1336+0308` (`ELG-45`) | **Seven uncataloged `2.41"–5.16"` matched-`z` lensed/dual quasars (`z = 0.79–2.63`)** | **All `14/14` components independently `P_QSO = 0.945–1.000`, `AGN`-variable, stationary (`PM < 3.3σ`), matched `|Δz| = 0.0003–0.0236` (`ELG-39` at `z = 2.6339/2.6342`!)**; **all `7/7` confirmed mid-IR AGNs in `CatWISE2020` (`W1 - W2 = +0.81` to `+1.19`)**; all `7/7` empirical `2.5°` field odds `P_z = 1.42 × 10⁻⁶` to `6.68 × 10⁻⁶`; Legacy DR10 RGB verified; `0` hits across SIMBAD, NED, 9 VizieR lens catalogs, arXiv, OpenAlex, SkyDex | `python3 ELG-39_to_45_GaiaDR4_MatchedZ_Quasar_Pairs/verify_elg39_45.py` |
+
+---
+
+## Wave 13 — First Ultra-Deep 7-Band Roman Space Telescope (`PID 1020`) Extragalactic Discoveries (`ELG-46` – `ELG-50`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-12) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-46` – `ELG-50`](ELG-46_to_50_Roman_PID1020_Extragalactic/)** *(batch, `N = 5`, unique IDs)* | `Roman J201703-293856` (`ELG-46`), `Roman J102122+194126` (`ELG-47`), `Roman J201848-294108` (`ELG-48`), `Roman J201853-294409` (`ELG-49`), `Roman J201914-293936` (`ELG-50`) | **Five raw-pixel 7-band (`F062`–`F213`) Roman `PID 1020` Cosmic-Dawn LBG, Little Red Dot & optically dark merger discoveries** | **`ELG-46` (`z ≈ 10.3` LBG `χ² = 5.7` vs Dusty `9.2`, `< 1.5σ` in `F062/F087/F106` → `32σ` `F184`, independently locked at `+11.22σ` & `+10.02σ` across a `1,911`-px `L2` `WFI18` dither shift!)**, **`ELG-47` (`z ≈ 9.8` 7-band `8,589 s` LBG `χ² = 2.0` vs Dusty `20.1`, `Δχ² = +18.1`!)**, **`ELG-48` (`r_50 = 0.158"` `133σ` Balmer-break LRD jumping `+1.91m` at `1.65 μm` to `F213 = 21.99 AB`)**, **`ELG-49` (optically dark resolved `0.4"` double-nucleus merger, `61σ` total)**, **`ELG-50` (`r_50 = 0.167"` optically dark LRD climbing `+3.09m` to `F213 = 23.01 AB`, `35.6σ`)**; `0` hits across Gaia DR4, Legacy DR10, DES DR2, VHS DR5, VLASS, eROSITA, SIMBAD, NED, SkyDex | `python3 ELG-46_to_50_Roman_PID1020_Extragalactic/verify_elg46_50.py` |
 
 ---
 

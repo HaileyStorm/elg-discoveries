@@ -1,0 +1,33 @@
+# Paper X: Eight Uncataloged Matched-Redshift Gravitationally Lensed and Compact Dual Quasars Discovered in Gaia DR4 (`ELG-38` through `ELG-45`)
+
+**Author:** Farouk Elghamry  
+**Date:** December 12, 2026  
+
+## Abstract
+We report the discovery of eight previously uncataloged, sub-`5.2"` matched-redshift extragalactic quasar pairs (`ELG-38` through `ELG-45`) identified by jointly cross-matching the December 2026 Gaia DR4 gravitational-lens component catalog (`gaiadr4.grav_lens_component`) with `gaiadr4.qso_candidates` and enforcing all-component zero-proper-motion and zero-parallax astrometry. Every one of the 16 individual components across the eight systems is independently classified by Gaia DR4 as a high-confidence quasar (`P_QSO = 0.945–1.000`), exhibits 10.5-year `AGN` photometric variability, is astrometrically stationary (`< 3.2σ`), and displays concordant low-resolution Gaia `BP/RP` quasar redshifts (`|Δz| = 0.0003–0.0236` across `z = 0.79–2.63`). The flagship ultra-compact system, **ELG-38 (`J094605.4+812320.7`)**, comprises two achromatic electric-violet quasars (`G = 20.29, 20.70`; `BP − RP = 0.570, 0.503`) separated by **`1.284"`** at `Dec = +81.39°` with four-decimal-place redshift agreement (`z = 0.9314` vs `0.9319`, `|Δz| = 0.0005`), a `CatWISE2020` mid-infrared AGN color `W1 − W2 = +0.78`, and an empirical `2.5°` field Poisson chance-alignment probability of **`4.51 × 10^-7` (`1 in 2.22 million`)**. Under a singular isothermal ellipsoid (SIE) lensing interpretation (`z_l = 0.39`), ELG-38 corresponds to an Einstein radius `θ_E = 0.642"` and lens velocity dispersion `σ_v = 208.0 km/s` (`log10(M_E/M_sun) = 11.03`); under a physical dual-quasar interpretation, it represents a `10.1 kpc` supermassive black hole pair at `z = 0.93`. Seven additional systems (`ELG-39` through `ELG-45`, separations `2.41"–5.16"`, empirical matched-redshift odds `1.42 × 10^-6` to `6.68 × 10^-6`, including `ELG-39` at `z = 2.6339/2.6342` with `|Δz| = 0.0003` and resolved dual CatWISE AGN colors `W1 − W2 = +0.85, +1.00`) form a homogeneous new discovery sample completely absent from SIMBAD (`15,494` known lenses), NED, Lemon+2019/2020/2023, Dawes+2023, He+2023, Storfer+2024, Ducourant+2018, Delchambre+2019, Gaia GraL+2022, arXiv, OpenAlex, and SkyDex.
+
+## 1. Selection Methodology & Star-Contamination Elimination
+Earlier Gaia DR2/DR3 multiplet lens searches were limited near `G ≈ 20.3–20.7` because secondary components frequently lacked independent `BP/RP` quasar redshifts and decade-baseline AGN variability classification, while chance projections of 1 quasar plus foreground Milky Way stars dominated raw `grav_lens_component` multi-component selections. By requiring: (i) `classlabel_dsc = 'quasar'` and `vari_best_class_name = 'AGN'` independently on *both* matched Gaia DR4 components, (ii) stationary 5-parameter astrometry (`pm_sig < 4.0` and zero parallax) on *every* quasar image, (iii) independent Gaia DR4 `BP/RP` redshift concordance (`z ≥ 0.45`, `|Δz| ≤ 0.035`), and (iv) angular separation `0.45" ≤ θ ≤ 6.5"`, we eliminate foreground stellar contaminants with near-100% purity—cleanly recovering benchmark Hubble-observed strong lenses while isolating eight completely uncataloged systems.
+
+## 2. Discovery Sample (`ELG-38` through `ELG-45`)
+
+| ID | Designation | Sep | `G` (A, B) | `BP − RP` (A, B) | `z_qsoc` (A, B) | `|Δz|` | `W1 − W2` | `r_perp` / `σ_v` (SIE) | `P_z` (2.5° field) |
+|---|---|---:|---|---|---|---|---|---|---|
+| ELG-38 | `J094605.4+812320.7` | 1.284" | 20.29, 20.70 | 0.57, 0.50 | 0.9314, 0.9319 | 0.0005 | +0.78 | 10.1 kpc / 208 km/s | 4.51e-07 |
+| ELG-39 | `J221149.2-290858.8` | 5.156" | 19.38, 20.19 | 0.49, 0.54 | 2.6339, 2.6342 | 0.0003 | +1.00 | 41.1 kpc / 384 km/s | 6.68e-06 |
+| ELG-40 | `J000416.5-262831.0` | 2.406" | 20.03, 20.70 | 0.77, 1.07 | 1.7848, 1.8039 | 0.0190 | +0.94 | 20.3 kpc / 284 km/s | 1.42e-06 |
+| ELG-41 | `J234558.2-090806.7` | 2.593" | 19.52, 20.36 | 0.43, 0.64 | 1.9356, 1.9252 | 0.0105 | +1.03 | 21.8 kpc / 290 km/s | 1.60e-06 |
+| ELG-42 | `J034227.9-060615.3` | 2.666" | 20.43, 20.64 | 0.85, 0.73 | 1.5290, 1.5170 | 0.0120 | +1.19 | 22.6 kpc / 313 km/s | 1.62e-06 |
+| ELG-43 | `J115804.7-350550.8` | 2.736" | 20.31, 20.32 | 0.59, 0.78 | 0.8047, 0.7825 | 0.0223 | +0.89 | 20.5 kpc / 301 km/s | 1.88e-06 |
+| ELG-44 | `J151416.6-185702.7` | 3.057" | 20.28, 20.46 | 1.48, 0.71 | 1.7456, 1.7692 | 0.0236 | +1.02 | 25.9 kpc / 322 km/s | 2.11e-06 |
+| ELG-45 | `J133615.1+030823.4` | 3.151" | 19.54, 20.61 | 0.52, 0.52 | 0.9452, 0.9329 | 0.0123 | +0.81 | 24.8 kpc / 326 km/s | 2.54e-06 |
+
+![ELG-38 Flagship Proof Plate](figures/elg38_proof_plate.png)
+
+![ELG-39 through ELG-45 Batch Proof Plate](figures/elg39_45_proof_plate.png)
+
+## 3. Physical Interpretation & Spectroscopic Follow-Up
+In Legacy Survey DR10 `grz` RGB cutouts (`16" × 16"`), all eight systems appear as crisp pairs of blue-violet point-like quasars. Because `z_l ≈ 0.35–0.85` elliptical lensing galaxies can remain buried beneath blended `G ≈ 19.4–20.7` quasar PSFs at ground-based `~1.0"` seeing (especially at `1.28"` in ELG-38), long-slit optical spectroscopy (`Keck/LRIS`, `VLT/FORS2`, or `Gemini/GMOS`, `R ~ 1000`, `15–30 min` per target) and high-resolution NIR imaging (`Keck/NIRC2 AO`, `HST`, or `Roman WFI`) will immediately distinguish strong gravitational lensing (identical emission-line velocity profiles and Mg II / Ca H+K deflector absorption) from `10–41 kpc` physical dual supermassive black hole pairs.
+
+## 4. Reproducibility
+All eight systems are fully verifiable offline via `ELG-38_GaiaDR4_1144725646149849600/verify_elg38.py` and `ELG-39_to_45_GaiaDR4_MatchedZ_Quasar_Pairs/verify_elg39_45.py`.
