@@ -1,8 +1,8 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-26`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-36`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
-**Date:** December 11, 2026
+**Date:** December 12, 2026
 
 ---
 
@@ -105,3 +105,14 @@
 - **`ELG-33` (`Gaia DR4 4480561186576873856` / `TIC 1679051920`, `RA = 278.86499°`, `Dec = +10.12148°`, `G = 19.10`, `d = 120.6 pc`):** **HIGHEST TIME-CRITICAL SPRING/SUMMER 2027 TARGET!** Two `20`-minute `Keck/LRIS`, `VLT/FORS2`, or `Gemini/GMOS` spectra separated by just **`66 days` — `2027-04-24` (RV max) and `2027-06-29` (RV min) bracketing `2027-05-20` periastron** — directly measure the full **`~57 km/s` peak-to-peak Balmer-line RV swing** and fix the massive WD `log g` (`m_1 ≈ 1.03 M_☉`). Pair with a 30-minute **`FAST` or `GBT` L-band pulsar search** (at `Dec = +10.1°`, `120.6 pc` — nearer than `RX J1856.5-3754`!).
 - **`ELG-32` (`Gaia DR4 6480059498710590208` / `TIC 1989759395`, `RA = 316.46787°`, `Dec = -47.30656°`, `G = 20.42`, `d = 210.2 pc`):** `VLT/FORS2` or `X-shooter` optical spectroscopy (`1 h`) locks atmospheric composition (`DA` vs `DB/DC`) and `log g ≈ 9.04` (`m_1 ≈ 1.21 M_☉` O–Ne WD), tracking the `K_1 = 17.7 km/s` kicked orbit through **`2029-07-01` RV max** and **`2029-12-21` periastron** (`M_tot ≈ 3.11 M_☉`); pair with deep `MeerKAT` L-band pulsar timing.
 - **`ELG-34` (`4128534564505282816`, `G = 14.83`, Ophiuchus) & `ELG-35` (`5342704677904582912`, `G = 16.55`, Centaurus):** `VLT/UVES`, `Magellan/MIKE`, or `SALT` classification & RV spectroscopy (`K_1 = 16.4` and `8.1 km/s`; `ELG-34` periastron `2027-05-04`, `ELG-35` RV max `2027-01-10` / periastron `2027-07-16`) + `GBT`/`MeerKAT` pulsar timing.
+
+---
+
+## Flagship 1-Night Confirmation Brief — `ELG-36` (`Gaia-BH7 B` `14.30 M_☉` Black-Hole Hierarchical Triple)
+
+- **Target:** `ELG-36` (`Gaia-BH7 B` = `Gaia DR4 1107730515848486016` / `TIC 705158429`, `5.656″` due North of `Gaia-BH7` = `1107730481491145216`, Camelopardalis, northern winter/spring prime target at `Dec = +71.25°`)
+- **Coordinates (ICRS):** `RA = 06h 02m 30.70s` (`90.62790°`), `Dec = +71° 15′ 00.9″` (`+71.25025°`)
+- **Brightness & Spectral Type:** `G = 19.60`, `r = 19.57`, `i = 19.02`, `z = 18.79`, `y = 18.56` (`K5–K6V`, `~0.66 M_☉`, cleanly resolved `5.66″` North of `G = 15.36` `Gaia-BH7`)
+- **Science Case:** Sole compact, bound wide tertiary candidate discovered across all `26` confirmed (`confidence_level = 1`) Gaia DR4 dormant black holes (`11,981 AU` projected at `d = 2,118 pc`, `3.4×` wider than `V404 Cygni`), locked in 2D proper motion (`Δμ = 0.112 mas/yr`, `χ² = 1.75`, `Δv_tan = 1.13 ± 0.87 < v_esc = 1.54 km/s`, `1 in 202,544` empirical field probability, `0/50,000` shifted cones) and 7-band Gaia+PS1 photometry (`Δχ² = +198.7`, `14.1σ` foreground rejection), placing a **`v_kick < 1.59 km/s` (`90%` CL) / `< 1.87 km/s` (`95%` CL)** direct-collapse limit on `Gaia-BH7`'s `14.30 M_☉` black hole.
+- **Minimal Decisive Program (`25 min` total on-source!):**
+  - **Northern 8–10m Optical Spectroscopy (`Keck/DEIMOS` or `LRIS`, `Gemini-N/GMOS`, `GTC/OSIRIS+`, or `LBT/MODS`):** One `20–30`-minute medium-resolution red spectrum (`R ≥ 3,000`, `8400–8800 Å` `Ca II` triplet + `Hα`) aligning the slit at `PA = 354.5°` (or offsetting `5.66″` N with a `0.7″–1.0″` slit oriented E–W to eliminate scattered light from `Gaia-BH7`!) yields `σ_RV ≈ 2–4 km/s`, `[Fe/H]`, and `log g` (confirming dwarf gravity at `2,118 pc` and matching `Gaia-BH7`'s systemic `RV` to seal full 6D gravitational binding in a single night!).

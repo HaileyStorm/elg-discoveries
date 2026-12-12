@@ -1,5 +1,5 @@
 {
-  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-22)",
+  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-36)",
   "author": "Farouk Elghamry (@pharaouk)",
   "date": "2026-12-12",
   "red_controls_file": "shared_controls/allwise_red_controls_neowise.csv",
@@ -3219,6 +3219,26 @@
       "significance": 26.5,
       "m1_msun": 0.47,
       "m2_msun": 1.625
+    },
+    "ELG-36": {
+      "target": {
+        "code": "ELG-36",
+        "slug": "elg-36-j060230",
+        "dir": "ELG-36_GaiaDR4_1107730515848486016",
+        "type": "wide-bh-hierarchical-triple-tertiary",
+        "sid": "1107730515848486016",
+        "host_bh": "Gaia-BH7 (Gaia DR4 1107730481491145216)",
+        "tic_id": "705158429",
+        "ra": 90.627902,
+        "dec": 71.250254,
+        "dist_pc": 2118.1,
+        "sep_arcsec": 5.656,
+        "sep_au": 11980.5,
+        "name": "ELG-36 (Gaia-BH7 B)"
+      },
+      "headline": "Wide 11,981 AU K5-K6V hierarchical tertiary orbiting the confirmed 14.305 M_sun dormant black hole Gaia-BH7 (Delta_mu=0.112 mas/yr, chi2=1.75, P_chance=1 in 202,544, 0/50k shifted cones, 14.1-sig 7-band SED distance lock, v_kick < 1.59 km/s at 90% CL)",
+      "paper": "Paper VIII (paper/paper8_gaia_bh7_hierarchical_triple.md)",
+      "verifier": "ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py"
     }
   }
 }

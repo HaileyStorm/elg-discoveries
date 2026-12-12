@@ -1,9 +1,9 @@
-# Companion Research Manuscripts (`ELG-1` through `ELG-35`)
+# Companion Research Manuscripts (`ELG-1` through `ELG-36`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Last Updated:** December 12, 2026  
 
-This directory contains seven self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 32 offline-regenerated verification plates (covering 35 discoveries, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, and `ELG-34 & ELG-35` pairs) under [`figures/`](figures/).
+This directory contains eight self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 33 offline-regenerated verification plates (covering 36 discoveries, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, and `ELG-34 & ELG-35` pairs) under [`figures/`](figures/).
 
 | Paper | Files | Scope & Designations | Core Theme |
 |---|---|---|---|
@@ -14,6 +14,7 @@ This directory contains seven self-contained thematic research manuscripts (each
 | **Paper V** | [`paper5_massgap_black_hole_elg27.md`](paper5_massgap_black_hole_elg27.md) · [`paper5_massgap_black_hole_elg27.tex`](paper5_massgap_black_hole_elg27.tex) | **`ELG-27`** (standalone) | Unindexed `2.572 [2.196, 3.021] M_☉` lower-mass-gap black hole candidate orbiting a quiet Dorado G-dwarf (`P = 89.640 d`, `22.5` orbits), independently validated via raw `618`-CCD Gaia DR4 `EPOCH_ASTROMETRY` refit/jackknife (`Δχ² = +359.4`), `4.78σ` RVS velocity smearing (`0/150` controls), live `31`-ch SPHEREx DR1 bare SED, and TESS CVZ |
 | **Paper VI** | [`paper6_sdb_ns_and_tov_heavy_ns.md`](paper6_sdb_ns_and_tov_heavy_ns.md) · [`paper6_sdb_ns_and_tov_heavy_ns.tex`](paper6_sdb_ns_and_tov_heavy_ns.tex) | **`ELG-28` – `ELG-31`** (4 objects) | Raw Gaia DR4 `EPOCH_ASTROMETRY`-validated discovery of a `123.2σ` hot subdwarf `sdB` + IR-dark `≥ 1.43 M_☉` Chandrasekhar-limit companion (`ELG-28` / `EC 21292-5934`, omitted from `nss_masses`), a `79.9 d` circular `2.06 M_☉` TOV-limit NS (`ELG-29`), and two wide `~1.87 M_☉` heavy NS binaries (`ELG-30 & ELG-31`) bracketing `e = 0.057` vs `e = 0.787` |
 | **Paper VII** | [`paper7_ultramassive_wd_and_sdb_neutron_stars.md`](paper7_ultramassive_wd_and_sdb_neutron_stars.md) · [`paper7_ultramassive_wd_and_sdb_neutron_stars.tex`](paper7_ultramassive_wd_and_sdb_neutron_stars.tex) | **`ELG-32` – `ELG-35`** (4 objects) | Mining the `gaiadr4.nss_masses = NULL` degenerate blind spot: two brand-new Gaia DR4 ultra-massive white dwarf + neutron star binaries (`ELG-32`: `1.21 M_☉` ONe WD + `1.91 M_☉` heavy NS, `M_tot ≈ 3.11 M_☉`; `ELG-33`: `120.6 pc` `1.03 M_☉` WD + `1.56 M_☉` NS, `7.1` kicked orbits) and two hot subdwarf + neutron star binaries (`ELG-34 & ELG-35`, `1.51–1.63 M_☉`) |
+| **Paper VIII** | [`paper8_gaia_bh7_hierarchical_triple.md`](paper8_gaia_bh7_hierarchical_triple.md) · [`paper8_gaia_bh7_hierarchical_triple.tex`](paper8_gaia_bh7_hierarchical_triple.tex) | **`ELG-36`** (standalone) | First resolved wide comoving hierarchical tertiary (`ELG-36` / `Gaia-BH7 B`, `1107730515848486016`, `5.66″` N = `11,981 AU`, K5–K6V) around a confirmed Gaia DR4 dormant black hole (`Gaia-BH7`, `14.305 M_☉`): `1 in 202,544` empirical field probability (`0/50k` shifted cones), `14.1σ` 7-band SED distance lock, and `< 1.59 km/s` (`90%` CL) direct-collapse natal-kick limit |
 
 ## Compiling LaTeX Sources
 
@@ -28,6 +29,7 @@ pdflatex paper4_unbound_hvs_and_eccentric_binaries.tex
 pdflatex paper5_massgap_black_hole_elg27.tex
 pdflatex paper6_sdb_ns_and_tov_heavy_ns.tex
 pdflatex paper7_ultramassive_wd_and_sdb_neutron_stars.tex
+pdflatex paper8_gaia_bh7_hierarchical_triple.tex
 ```
 
-All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-35` folders of this repository.
+All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-36` folders of this repository.
