@@ -1,7 +1,7 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-51`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-52`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Release Date:** December 12, 2026 *(Full 50-Object Audit & Wave 14 `ELG-51` Addition: December 13, 2026)*  
+**Release Date:** December 12, 2026 *(Full 50-Object Audit & Waves 14–15 `ELG-51`/`ELG-52` Additions: December 13, 2026)*  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
 This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for fifty previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY`, `MEAN_SPECTRUM_RVS`, `grav_lens_component`, and `qso_candidates`), **Nancy Grace Roman Space Telescope (`PID 1020`, 7-band `F062`–`F213` WFI raw science pixels & `L2` dithers)**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
@@ -152,6 +152,14 @@ This repository provides **100% offline-reproducible verification scripts, froze
 
 ---
 
+## Wave 15 — Forensic Refutation of Unrefuted Gaia DR4 Black-Hole Candidate `Gaia-BHOI-085` (`FY Car`) & Face-On Dusty Post-AGB Candidate `Gaia-BHOI-072` (`IRAS 17339-2821`) (`ELG-52`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-13) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-52`](ELG-52_GaiaBHOI085_072_PostAGB_Impostors/)** *(Refutation + Candidate · `N = 2` + `126`-row audit)* | `Gaia-BHOI-085` (`FY Car` / `IRAS 10486-6216` / `AKARI 0.82"`, `5241913370370766848`, `162.64457°, -62.53812°`) & `Gaia-BHOI-072` (`IRAS 17339-2821` / `AKARI 0.96"`, `4060423843624457728`, `264.28019°, -28.38981°`) | **Refutation of unrefuted DR4 `conf=2` BH `Gaia-BHOI-085` (`FY Car`) via parallax-independent RVS + conjunction RVb dimming & face-on dusty post-AGB candidate `Gaia-BHOI-072`** | **Complete `126/126` `gaiadr4.bh_two_body_orbit` audit** (verifying `118/119` rows already apply `tentative_parallax_bias` and `26/26` `conf=1` BHs are quiet/dust-free): **`Gaia-BHOI-085`** (listed `8.32 M_☉`, `refute=NULL`, `LPV=False`) is VSX `RVB` **`FY Car`** / **`IRAS 10486-6216`** / unsaturated **`AKARI 0.82"` (`1.68/1.48 Jy`)** (`prob_rv=97.6%`, `L_tot=2,645 L_☉`, `L_IR/L_*=1.04`); combining post-AGB `M_1=0.60±0.08 M_☉` with An et al.'s (`arXiv:2612.09953`) parallax-independent `f_RV/sin³i=0.840 M_☉` yields **`M_2,RV=1.59 [1.20, 2.07] M_☉` (`P>3=0.63%`)**, while visit-grouped (`N=54`) RVb dimming (`ΔG=0.471m`, `p=2.21e-6`) locks to orbital conjunction (`u_min=258.8°`, `r(sin u)=-0.518`) and `a_0=0.535` vs `a_1,RV=0.333 mas` (`+0.202 mas/+1.14 AU` excess) explains `K_RV/K_pred=0.62` via circumbinary-disk VIM/residual bias; **`Gaia-BHOI-072`** (`IRAS 17339-2821` / `AKARI 0.96"` `3.42 Jy`, `prob_rv=69.1%`, `L_tot=4,337 L_☉`, `L_IR/L_*=1.02`, face-on `i=23.5°` null RVb `p=0.623`) confirms disk viewing-angle physics with borderline `M_2,astro=3.03 [2.33, 4.02] M_☉` awaiting RVs | `python3 ELG-52_GaiaBHOI085_072_PostAGB_Impostors/verify_elg52.py` |
+
+---
+
 ## Quickstart: Reproduce Every Number & Figure Offline (< 15 Seconds)
 
 ```bash
@@ -222,13 +230,16 @@ python3 ELG-46_to_50_Roman_PID1020_Extragalactic/verify_elg46_50.py
 
 # Wave 14 — WDS 01155-4734 6D-Bound 3+1 Hierarchical Quadruple (Doubly-Confirmed Coplanar Inner Triple)
 python3 ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704/verify_elg51.py
+
+# Wave 15 — Refutation of Gaia-BHOI-085 (FY Car) & Gaia-BHOI-072 (IRAS 17339-2821) + 126-Row DR4 BH Audit
+python3 ELG-52_GaiaBHOI085_072_PostAGB_Impostors/verify_elg52.py
 ```
 
 Every script reads only local frozen public-archive CSV/JSON files and compressed cutouts inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv` for Wave 1), prints a full verification ledger, and regenerates the verification plate under `figures/`.
 
 ## Companion Papers & Telescope Follow-Up Proposals
 
-Twelve self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 38 figures in [`paper/figures/`](paper/figures/), each updated with 2026-12-13 Erratum/Audit notes) cover the complete `ELG-1` through `ELG-51` catalog:
+Thirteen self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 39 figures in [`paper/figures/`](paper/figures/), each updated with 2026-12-13 Erratum/Audit notes) cover the complete `ELG-1` through `ELG-52` catalog:
 
 - **Paper I (`ELG-1` – `ELG-5`):** [`paper/manuscript.md`](paper/manuscript.md) · [`paper/manuscript.tex`](paper/manuscript.tex) — *Mid-Infrared Stellar and Passive-Elliptical Anomalies*
 - **Paper II (`ELG-6` – `ELG-9`, `ELG-21` – `ELG-26`):** [`paper/paper2_compact_object_binaries.md`](paper/paper2_compact_object_binaries.md) · [`paper/paper2_compact_object_binaries.tex`](paper/paper2_compact_object_binaries.tex) — *Ten Gaia DR4 Astrometric Dark-Companion Systems Spanning Substellar Remnants to Massive Neutron Stars*
@@ -242,6 +253,7 @@ Twelve self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.t
 - **Paper X (`ELG-38` – `ELG-45`):** [`paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.md`](paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.md) · [`paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex`](paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex) — *Eight Uncataloged Gaia DR4 Lensed / Dual Quasar Candidates (With `BP/RP` Blending & Look-Elsewhere Audit)*
 - **Paper XI (`ELG-46` – `ELG-50`):** [`paper/paper11_elg46_to_50_roman_pid1020_extragalactic.md`](paper/paper11_elg46_to_50_roman_pid1020_extragalactic.md) · [`paper/paper11_elg46_to_50_roman_pid1020_extragalactic.tex`](paper/paper11_elg46_to_50_roman_pid1020_extragalactic.tex) — *Five Uncataloged 7-Band Roman Space Telescope (`PID 1020`) Optically Dark & Balmer-Break Dusty Galaxies (`z ~ 2–4`)*
 - **Paper XII (`ELG-51` standalone):** [`paper/paper12_elg51_wds01155_3plus1_quadruple.md`](paper/paper12_elg51_wds01155_3plus1_quadruple.md) · [`paper/paper12_elg51_wds01155_3plus1_quadruple.tex`](paper/paper12_elg51_wds01155_3plus1_quadruple.tex) — *`ELG-51` (`WDS 01155-4734`): Upgrading a Visual Double into a 6D-Bound `3+1` Hierarchical Quadruple With a Doubly-Confirmed (`OrbitalAlternativeMultiple` + `SB1SB1`) Coplanar (`i_mut = 2.61°`) Inner Triple*
+- **Paper XIII (`ELG-52` standalone):** [`paper/paper13_elg52_dr4_bh_impostors.md`](paper/paper13_elg52_dr4_bh_impostors.md) · [`paper/paper13_elg52_dr4_bh_impostors.tex`](paper/paper13_elg52_dr4_bh_impostors.tex) — *`ELG-52` (`Gaia-BHOI-085` = `FY Car` & `Gaia-BHOI-072` = `IRAS 17339-2821`): Refutation of Unrefuted Gaia DR4 Black-Hole Candidate `Gaia-BHOI-085` via Parallax-Independent RVS & Conjunction RVb Obscuration, Face-On Post-AGB Candidate `Gaia-BHOI-072`, and Complete `126`-Row Audit*
 - **Follow-Up Observing Proposals (`ELG-1` – `ELG-50`, 2026-12-13 Triaged, JWST MIRI/NIRCam, Keck/VLT/Gemini/GTC/LBT/Magellan, SPHERE/Roman, ALMA/NOEMA/VLBA, Chandra/VLA/MeerKAT/FAST):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
 
 ## Citation

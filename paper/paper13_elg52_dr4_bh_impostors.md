@@ -1,0 +1,60 @@
+# Paper XIII: *ELG-52* — Refutation of Unrefuted Gaia DR4 Black-Hole Candidate `Gaia-BHOI-085` (`FY Car`) via Parallax-Independent RVS and Conjunction RVb Obscuration, Face-On Post-AGB Candidate `Gaia-BHOI-072` (`IRAS 17339-2821`), and Complete `126`-Row Forensic Audit
+
+**Author:** Farouk Elghamry  
+**Affiliation:** Independent Researcher (`https://github.com/pharaouk/elg-discoveries`)  
+**Date:** December 13, 2026
+
+---
+
+## Abstract
+
+We present a complete `126 / 126` forensic audit of ESA's official Gaia Data Release 4 black-hole catalog (`gaiadr4.bh_two_body_orbit`: `55` unrefuted [`26` `conf_level = 1`, `29` `conf_level = 2`] and `71` already refuted) combining raw 66-month three-band Gaia DR4 `EPOCH_PHOTOMETRY`, `gaiadr4.vari_classifier_result`, sub-arcsecond unsaturated `AKARI/IRC`, `IRAS` Point Source Catalog (`12/25 μm`), AllWISE/2MASS, AAVSO VSX, ASAS-SN, and the independent Gaia DR4 RVS velocity fits of An et al. (`arXiv:2612.09953`). Across `119` rows with `(a_0, ϖ, P, f_M,a)`, `118 / 119` match `(a_0 / (ϖ − Δϖ_bias))³ / P_yr²` to `< 2%` (`0 / 119` match uncorrected `ϖ_raw`), confirming that ESA's published `mass_function_astro` already incorporates `tentative_parallax_bias`. In the mid-IR excess versus raw Gaia `G`-band amplitude plane, **exactly two of the `55` unrefuted candidates** (`refute_reason = NULL`, `notes = NULL`, `in_vari_long_period_variable = False`) sit in the high-dust, high-amplitude Post-AGB / RV Tauri Impostor Island (`W1 − W2 > +1.1`, `ΔG > 0.89 mag`):
+
+1. **Ironclad Black-Hole Refutation — `Gaia-BHOI-085` (`Gaia DR4 5241913370370766848`, listed `M_2 = 8.32 M_☉`, `P_orb = 1,031.03 d`, `e = 0.3278`, `i = 117.51° ± 2.2°`):** Cross-matches the classical AAVSO VSX `RVB` variable **`FY Car`** (`0.11″`, `P = 54.22 d`), **`IRAS 10486-6216`** (`1.63 / 1.53 Jy`, `q = 3, 3`), and sub-arcsecond unsaturated **`AKARI/IRC`** (`0.82″`, `S09 = 1.683 ± 0.038 Jy`, `S18 = 1.482 ± 0.022 Jy`, `q = 3, 3`). ESA's own `vari_classifier_result` assigns `prob_rv = 97.6%` (`used_in_training = True`), yet DPAC failed to flag it because `in_vari_long_period_variable = False`. Fitting only unsaturated photometry (`Gaia + 2MASS + AKARI + W3/W4 + IRAS`, excluding saturated `W1/W2`) at `d = 5.654 kpc` gives `L_tot = 2,645 L_☉` (`L_IR / L_* = 1.04`, `R_* = 37.6 R_☉ < R_L(peri) = 111.9 R_☉`), identifying a canonical `M_1 = 0.60 ± 0.08 M_☉` post-AGB star rather than ESA's `4.44 M_☉` supergiant. Combining `M_1 = 0.60 ± 0.08 M_☉` with An et al.'s **parallax-independent** 20-epoch Gaia RVS measurement (`K_RV = 18.66 ± 2.55 km/s`, `f_RV / sin³i = 0.840 [0.539, 1.240] M_☉`) directly yields **`M_2,RV = 1.59 [1.20, 2.07] M_☉` (`P(M_2 > 3 M_☉) = 0.63%`)**, decisively refuting ESA's `8.32 M_☉` black hole and establishing `FY Car`'s first 3D binary orbit. Grouping correlated 106-min Gaia FOV transit doublets (`0.5 d`, `N = 54` independent visits) reveals a **`0.471 mag` RVb orbital obscuration wave (`R² = 0.400`, `F = 16.99`, `p = 2.21 × 10⁻⁶`)** atop `27.13 d` (`2P = 54.26 d`) pulsations; folding on Keplerian argument of latitude `u = ν + ω` locks minimum light to **`u_minlight = 258.8°`** (`11.2°` from exact conjunction `270°`; `r(sin u) = -0.518` vs quadrature `r(cos u) = -0.021`). Comparing Gaia's `a_0 = 0.535 mas` (`3.03 AU`) against `a_1,RV = 0.333 mas` (`1.88 AU`) uncovers a **`+0.202 mas` (`+1.14 AU`, `a_0 / a_1 = 1.61`) astrometric excess** that normal luminous-companion dilution (`a_0 < a_1`) cannot produce — physically explaining An et al.'s unexplained `K_RV / K_pred = 0.62` deficit via **orbital-phased circumbinary-disk VIM** (scattered-light / obscuration centroid shift across the `~1–2 AU` inner rim) and/or residual chromatic/variability parallax underestimation.
+2. **Face-On Post-AGB Impostor Candidate & Viewing-Angle Control — `Gaia-BHOI-072` (`Gaia DR4 4060423843624457728`, `P_orb = 1,466.40 d`, `e = 0.1064`, `i = 23.50° ± 7.4°`):** Cross-matches **`IRAS 17339-2821`** (`5.30 / 4.06 Jy`), `ASASSN-V J173707.25-282323.1` (`0.25″`, `SR`, `P = 78.4 d`), and unsaturated **`AKARI/IRC`** (`0.96″`, `S18 = 3.419 ± 0.039 Jy`, `q = 3`), with DR4 `prob_rv = 69.1% / prob_cep = 95.0%`, `0.894 mag` pulsations (`P_puls = 30.26 d`), and `L_tot = 4,337 L_☉` (`L_IR / L_* = 1.02`, `R_* = 55.9 R_☉ < R_L = 187.3 R_☉`). Its nearly face-on inclination (`23.5°`) shows clean null orbital dimming (`N = 31` visits, `R² = 0.033`, `p = 0.623`) contrasting edge-on `FY Car` (`117.5°`, `p = 2.21 × 10⁻⁶`), providing direct astrometric confirmation of the circumbinary-disk viewing-angle paradigm. Replacing ESA's `5.77 M_☉` primary with `0.60 ± 0.08 M_☉` at ESA's true bias-corrected `mf_astro = 2.1201 M_☉` gives borderline **`M_2,astro = 3.03 [2.33, 4.02] M_☉` (`P(>3 M_☉) = 51.7%`)**; because `16.8 km/s` pulsational jitter swamps its 10 RVS epochs, `Gaia-BHOI-072` is classified as a dusty post-AGB BH-impostor candidate awaiting multi-epoch ground-based RVs rather than a mass-confirmed refutation.
+
+---
+
+![ELG-52 6-Panel Verification Plate](figures/elg52_dr4_bh_impostor_proof.png)
+
+---
+
+## 1. Complete `126 / 126` Audit & ESA `mass_function_astro` Convention Check
+
+ESA's `gaiadr4.bh_two_body_orbit` table lists `126` entries (`26` unrefuted `conf_level = 1`, `29` unrefuted `conf_level = 2`, and `71` refuted `conf_level = 3`, including previously recognized RV Tauri / post-AGB impostors such as `DY Ori = Gaia-BHOI-067`). Direct verification across all `119` rows carrying `(a_0, ϖ, P, f_M,a)` confirms that `118 / 119` match `(a_0 / (ϖ − Δϖ_bias))³ / P_yr²` to `< 2%` while `0 / 119` match uncorrected `ϖ_raw`; specifically, `(a_0 / ϖ_corr)³ / P_yr²` reproduces ESA's published `mass_function_astro` to four decimal places on both `Gaia-BHOI-085` (`3.4748 M_☉`) and `Gaia-BHOI-072` (`2.1201 M_☉`), and matches An et al.'s (`arXiv:2612.09953`) `K_pred = 30.0` and `9.7 km/s`.
+
+Uniformly combining raw 66-month Gaia DR4 `G/BP/RP` `EPOCH_PHOTOMETRY`, AllWISE/2MASS, `IRAS` PSC, sub-arcsecond `AKARI/IRC`, AAVSO VSX, ASAS-SN, and `gaiadr4.vari_classifier_result` across all `126` rows confirms that `26 / 26` `conf_level = 1` BHs are photometrically quiet and free of hot circumbinary dust (all apparent `W4` excesses in `conf_level = 1` are `qph = AAUU/AABU` upper limits), while **exactly two unrefuted `conf_level = 2` `Orbital`-only entries — `Gaia-BHOI-085` and `Gaia-BHOI-072` — occupy the isolated dusty pulsating post-AGB / RV Tauri regime (`W1 − W2 > +1.1`, `ΔG > 0.89 mag`)**. Neither object appears in six standard post-AGB / RV Tauri compilations (`Kluska+2022`, `De Ruyter+2006`, `Gezer+2015`, `Kiss+2007`, `Bódi & Kiss 2019`, `Kamath+2022`), nor were their VSX/IRAS/AKARI identities recognized in `gaiadr4.bh_two_body_orbit`, An et al. (`arXiv:2612.09953`), Dec 2026 Zenodo deposits, or SkyDex.
+
+---
+
+## 2. Target-by-Target Forensic Proof
+
+| Quantity | `Gaia-BHOI-085` (`5241913370370766848`) | `Gaia-BHOI-072` (`4060423843624457728`) |
+|---|---|---|
+| Classification Verdict | **Ironclad BH Refutation (`M_2,RV = 1.59 M_☉`)** | **Face-On Post-AGB Impostor Candidate (Needs RVs)** |
+| Cross-IDs | **`FY Car` (`0.11″`)**, **`IRAS 10486-6216`**, **`AKARI 0.82″`**, `ASASSN-V J1050` | **`IRAS 17339-2821`**, **`ASASSN-V J1737` (`0.25″`)**, **`AKARI 0.96″`** |
+| ICRS / Galactic `b` | `162.644571°, -62.538121°` (`b = -2.86°`, Carina) | `264.280186°, -28.389807°` (`b = +1.87°`, Bulge) |
+| ESA BH Status / DR4 `vari` | `conf=2`, `Orbital`, `refute=NULL`, `LPV=False` · **`prob_rv = 97.6%`** (`train=True`) | `conf=2`, `Orbital`, `refute=NULL`, `LPV=False` · **`prob_rv = 69.1%`, `cep = 95.0%`** |
+| Orbit & Inclination | `P = 1,031.03 d`, `e = 0.3278`, **`i = 117.51° ± 2.2°`** (edge-on), `ω = 81.81°` | `P = 1,466.40 d`, `e = 0.1064`, **`i = 23.50° ± 7.4°`** (face-on), `ω = 1.81°` |
+| Bias-Corr `d` / ESA `mf_pub` | `ϖ_corr = 0.1769 mas` (`d = 5.654 kpc`) · `3.4748 [2.5356, 4.8090] M_☉` | `ϖ_corr = 0.2535 mas` (`d = 3.945 kpc`) · `2.1201 [1.5036, 3.0956] M_☉` |
+| Unsat. `AKARI` & `IRAS` | `AKARI S09 = 1.683`, `S18 = 1.482 Jy`; `IRAS 1.63 / 1.53 Jy` (`q=3,3`) | `AKARI S18 = 3.419 Jy`; `IRAS 5.30 / 4.06 Jy` (`q=3,3`) |
+| Unsat. Bolometric & Roche | `L_tot = 2,645 L_☉` (`L_IR/L_* = 1.04`), `R_* = 37.6 < R_L = 111.9 R_☉` | `L_tot = 4,337 L_☉` (`L_IR/L_* = 1.02`), `R_* = 55.9 < R_L = 187.3 R_☉` |
+| Grouped `0.5 d` RVb Wave | `N = 54` visits: **`ΔG = 0.471m`, `R² = 0.400`, `F = 16.99`, `p = 2.21 × 10⁻⁶`** | `N = 31` visits: **`ΔG = 0.109m`, `R² = 0.033`, `F = 0.48`, `p = 0.623` (null)** |
+| Kepler Conjunction (`u=ν+ω`) | **`u_minlight = 258.8°`** (conj `270°`), **`r(sin u) = -0.518`** vs `r(cos u) = -0.021` | Null (`r(sin u) = +0.124`, `r(cos u) = +0.086`, `p = 0.707`) |
+| Residual Pulsation Period | `P_puls = 27.13 d` (**`2P = 54.26 d`** vs VSX `54.22 d`, `0.07%` match!) | `P_puls = 30.26 d` (`2P = 60.53 d`, `LS = 0.431`; VSX `SR 78.4 d`) |
+| Astro-Only `M_2` (`M_1=0.60`) | `4.46 [3.46, 5.81] M_☉` (`P(>3) = 94.1%` — inflated by VIM/bias!) | **`3.03 [2.33, 4.02] M_☉`** (`P(>3) = 51.7%` — borderline, needs RVs) |
+| Parallax-Indep. RVS `M_2` | **`1.59 [1.20, 2.07] M_☉`** (**`P(>3) = 0.63%`**; `f_RV/sin³i = 0.840 M_☉`) | `K_RV = 6.4^{+7.2}_{-4.6}` swamped by `16.8 km/s` jitter (`10` RVs) |
+| Astrometric Excess (`a_0` vs `a_1`) | **`a_0 = 0.535 mas (3.03 AU)` vs `a_1,RV = 0.333 mas (1.88 AU)` -> `+0.202 mas (+1.14 AU)`** | Requires RV semi-amplitude to test for VIM/parallax excess |
+
+---
+
+## 3. Physical Origin of An et al.'s `K_RV / K_pred = 0.62` Deficit & Viewing-Angle Proof
+
+1. **Why `FY Car` (`Gaia-BHOI-085`) Exhibits `a_0 > a_1,RV` (`K_RV / K_pred = 0.62`):** An et al. (`arXiv:2612.09953`) measured `K_RV = 18.66 ± 2.55 km/s` (`f_RV / sin³i = 0.840 M_☉`) across `20` Gaia DR4 RVS epochs versus `K_pred = 30.0 km/s` (`a_0 = 0.535 mas = 3.03 AU` at `d = 5.654 kpc`), noting that luminous-companion light dilution cannot explain `K_RV < K_pred` (since secondary flux pulls the photocenter *inward*, `a_0 < a_1`, yielding `K_RV > K_pred`). Identifying `Gaia-BHOI-085` as the dusty RVb post-AGB binary **`FY Car`** resolves this physically: at `d = 5.654 kpc`, the true spectroscopic stellar orbit is `a_1,RV = 1.88 AU = 0.333 mas`, leaving an **excess astrometric amplitude of `+0.202 mas` (`+1.14 AU`, `a_0 / a_1 = 1.61`)**. In an edge-on (`i = 117.5°`) post-AGB binary surrounded by an optically bright (`L_IR / L_* = 1.04`) circumbinary disk with a `~1–2 AU` inner sublimation rim, orbital-phased `0.47 mag` dust obscuration and asymmetric scattered light shift the optical photocenter across the disk cavity (Variability-Induced Motion / VIM) — and/or chromatic/pulsational variability introduces residual parallax bias beyond ESA's global zero-point correction — naturally inflating `a_0 / ϖ` above `a_1,RV`.
+2. **Conjunction-Locked RVb Obscuration & Direct 3D Disk Inclination Test:** Folding `FY Car`'s `54` independent Gaia DR4 visits onto Keplerian `u = ν + ω` places minimum light at `u_minlight = 258.8°` — within `11.2°` of orbital conjunction (`270°`, with the two faintest epochs at `269.7°` and `270.3°`, `r(sin u) = -0.518` vs `r(cos u) = -0.021`). Contrasting edge-on `FY Car` (`i = 117.5°`, `p = 2.21 × 10⁻⁶`) against nearly face-on `IRAS 17339-2821` (`i = 23.5°`, `L_IR / L_* = 1.02`, null orbital dimming `p = 0.623`) provides direct 3D Gaia astrometric confirmation of the circumbinary-disk viewing-angle paradigm (Manick et al. 2017; Kluska et al. 2022).
+
+---
+
+## 4. Reproducibility & Follow-Up
+
+All verification statistics, ESA convention checks, 50,000-draw MC posteriors, visit-grouped F-tests, Keplerian conjunction fits, unsaturated `AKARI/IRAS` SEDs, and both figures reproduce 100% offline in `< 4 s` via `ELG-52_GaiaBHOI085_072_PostAGB_Impostors/verify_elg52.py`. High-resolution optical spectroscopy (e.g., `VLT/UVES`, `Magellan/MIKE`, or `SALT/HRS`) can measure photospheric refractory-element depletion (`[Fe/Zn]`, `[Ti/S]`) in both stars and obtain multi-epoch RVs on `Gaia-BHOI-072` (`IRAS 17339-2821`) across its `1,466 d` orbit to beat its `16.8 km/s` pulsational jitter and test whether it shares `FY Car`'s `~1–2 M_☉` A/F companion + astrometric VIM excess.
