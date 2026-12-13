@@ -1,9 +1,9 @@
-# Companion Research Manuscripts (`ELG-1` through `ELG-50`)
+# Companion Research Manuscripts (`ELG-1` through `ELG-51`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Last Updated:** December 13, 2026 *(All 11 manuscripts carry dated 2026-12-13 Audit/Erratum notes)*  
+**Last Updated:** December 13, 2026 *(Papers I–XI carry dated 2026-12-13 Audit/Erratum notes; Paper XII added for `ELG-51`)*  
 
-This directory contains eleven self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 37 offline-regenerated verification plates (covering 50 discoveries, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, `ELG-34 & ELG-35`, `ELG-39`–`ELG-45`, and `ELG-46`–`ELG-50` collections) under [`figures/`](figures/).
+This directory contains twelve self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 38 offline-regenerated verification plates (covering 51 discoveries, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, `ELG-34 & ELG-35`, `ELG-39`–`ELG-45`, and `ELG-46`–`ELG-50` collections) under [`figures/`](figures/).
 
 | Paper | Files | Scope & Designations | Core Theme |
 |---|---|---|---|
@@ -18,6 +18,7 @@ This directory contains eleven self-contained thematic research manuscripts (eac
 | **Paper IX** | [`paper9_elg37_halo_compact_triple.md`](paper9_elg37_halo_compact_triple.md) · [`paper9_elg37_halo_compact_triple.tex`](paper9_elg37_halo_compact_triple.tex) | **`ELG-37`** (standalone) | Ancient metal-poor Galactic halo (`b = +69.2°`, `Z = +2.11 kpc`, `[M/H] = -1.04`, `v_tan = 250 km/s`) wide hierarchical triple (`1485978179549964288` + `1485978183845369856`, `5.05″` WNW = `11,399 AU`, `1 in 46.2M` empirical field odds, `0/50k` shifted cones) hosting a dark `1.85 M_☉` compact remnant (`84.9%` NS / `15.1%` ultra-massive WD), externally confirmed by `3.6°` DR3→DR4 orbital-reflex vector alignment (`11.2×` snap) and `v_kick < 0.96 km/s` (`90%` CL) |
 | **Paper X** | [`paper10_elg38_to_45_gaia_dr4_quasar_pairs.md`](paper10_elg38_to_45_gaia_dr4_quasar_pairs.md) · [`paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex`](paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex) | **`ELG-38` – `ELG-45`** (8 objects) | Eight uncataloged Gaia DR4 lensed / dual quasar candidates (`1.284"–5.156"`, `z = 0.79–2.63`), audited 2026-12-13: `ELG-38` (`1.284"`) `BP/RP` blending (`C=2.09/2.67`) disclosed (anchored on Legacy DR10 + Image A `1.06m` `G` var); `ELG-39`–`ELG-45` all `>2.1"` AC-safe (`14/14` unblended `G` var, `6/6` northern resolved in PS1 DR2; `ELG-39` & `ELG-42` standouts) |
 | **Paper XI** | [`paper11_elg46_to_50_roman_pid1020_extragalactic.md`](paper11_elg46_to_50_roman_pid1020_extragalactic.md) · [`paper11_elg46_to_50_roman_pid1020_extragalactic.tex`](paper11_elg46_to_50_roman_pid1020_extragalactic.tex) | **`ELG-46` – `ELG-50`** (5 objects) | Five raw-pixel-verified, zero-artifact Roman Space Telescope (`PID 1020`) optically dark & Balmer-break dusty galaxies (`z ~ 2–4`, reclassified 2026-12-13 under strictly physical `D4000 <= 4.0` SEDs): `ELG-46` (`L2` dither locked), `ELG-47` (dusty Balmer-break w/ low-prior `z ~ 9.8` secondary), `ELG-48` (`133σ` compact `z ~ 3.95` Balmer-break / obscured AGN), `ELG-49` (`0.4"` dusty merger), and `ELG-50` (`z ~ 2.2` heavily reddened dusty galaxy / red AGN) |
+| **Paper XII** | [`paper12_elg51_wds01155_3plus1_quadruple.md`](paper12_elg51_wds01155_3plus1_quadruple.md) · [`paper12_elg51_wds01155_3plus1_quadruple.tex`](paper12_elg51_wds01155_3plus1_quadruple.tex) | **`ELG-51`** (standalone) | Upgrading `WDS 01155-4734` (`4932280626718920704` + `4932280557999444224`, `29.43" = 4,749 AU`) into a 6D-bound `3+1` hierarchical quadruple: 1 of 51 `strict_sample = True` Gaia DR4 triples doubly confirmed by `OrbitalAlternativeMultiple` + `SB1SB1` (`i_mut = 2.61°`, `180°` node flip broken spectroscopically, `a_0/a_1 = 0.935 & 0.939`), `42.5×` DR3→DR4 parallax snap (`5.79σ → 1.11σ`), `ΔRV = 0.11 ± 0.97 km/s`, `1 in 317M` 5D field odds (`0/50k` cones), `Y_MA01 = 1.008`, 2,000-orbit true-phase symplectic N-body stable |
 
 ## Compiling LaTeX Sources
 
@@ -36,6 +37,7 @@ pdflatex paper8_gaia_bh7_hierarchical_triple.tex
 pdflatex paper9_elg37_halo_compact_triple.tex
 pdflatex paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex
 pdflatex paper11_elg46_to_50_roman_pid1020_extragalactic.tex
+pdflatex paper12_elg51_wds01155_3plus1_quadruple.tex
 ```
 
-All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-50` folders of this repository.
+All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-51` folders of this repository.

@@ -3275,6 +3275,18 @@
       "paper": "Paper VIII (paper/paper8_gaia_bh7_hierarchical_triple.md)",
       "verifier": "ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py",
       "audit_status_2026_12_13": "candidate_survivor"
+    },
+    "ELG-51": {
+      "designation": "ELG-51",
+      "skydex_id": "elg-51-j011532",
+      "object": "WDS 01155-4734 (TYC 8036-482-1 / Gaia DR4 4932280626718920704 + 4932280557999444224)",
+      "ra_deg": 18.88333,
+      "dec_deg": -47.565148,
+      "class": "6D-bound 3+1 hierarchical quadruple (doubly-confirmed OAM+SB1SB1 coplanar inner triple)",
+      "status": "candidate",
+      "folder": "ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704",
+      "verify_script": "ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704/verify_elg51.py",
+      "headline": "Upgrades 1998 visual double WDS 01155-4734 (29.43\" = 4,749 AU, d=161.4 pc) into a 6D-bound 3+1 hierarchical quadruple; 1 of 51 strict_sample=True Gaia DR4 triples with BOTH OrbitalAlternativeMultiple (70.53/615.15 d, sig=80.1, hill=1.133) & SB1SB1 (48 RVs, gof=-0.291); SB1SB1 phase-locks (-179.5/+177.3 deg) break the 180-deg node flip to i_mut=2.61 deg (ESA P<20=99.90%); a0/a1=0.935 & 0.939 matches ESA flag=A masses (0.87+0.45)+0.45+0.66=2.43 M_sun; 42.5x DR3->DR4 parallax snap (5.79->1.11 sig), dRV=0.11 sig, dv_tan=0.499<0.953 km/s, 1 in 317M 5D odds (0/50k cones), Y_MA01=1.008, 2000-orb N-body stable."
     }
   },
   "audit_date": "2026-12-13",

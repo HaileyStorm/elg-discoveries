@@ -1,7 +1,7 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-50`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-51`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Release Date:** December 12, 2026 *(Full 50-Object Audit & Corrections: December 13, 2026)*  
+**Release Date:** December 12, 2026 *(Full 50-Object Audit & Wave 14 `ELG-51` Addition: December 13, 2026)*  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
 This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for fifty previously unreported astronomical discoveries across live **Gaia DR4** (including raw CCD-level `EPOCH_ASTROMETRY`, `MEAN_SPECTRUM_RVS`, `grav_lens_component`, and `qso_candidates`), **Nancy Grace Roman Space Telescope (`PID 1020`, 7-band `F062`–`F213` WFI raw science pixels & `L2` dithers)**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2 / DECaPS DR2**, **Pan-STARRS1**, **SkyMapper DR4**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
@@ -144,6 +144,14 @@ This repository provides **100% offline-reproducible verification scripts, froze
 
 ---
 
+## Wave 14 — Upgrading `WDS 01155-4734` into a 6D-Bound `3+1` Hierarchical Quadruple With Doubly-Confirmed Coplanar Inner Triple (`ELG-51`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-13) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-51`](ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704/)** | `WDS 01155-4734` (`TYC 8036-482-1` / `Gaia DR4 4932280626718920704` + `4932280557999444224`) · `18.88333°, -47.56515°` (`b = -69.0°`, Sculptor/Phoenix) | **6D-bound `3+1` hierarchical quadruple (`29.43" = 4,749 AU`, `d = 161.4 pc`) upgrading a 1998 visual double** | **1 of only 51 `strict_sample = True` triples in Gaia DR4 doubly confirmed by BOTH `OrbitalAlternativeMultiple` (`70.53 / 615.15 d`, `8.72:1`, `sig = 80.1`, `flags = 0`, `hill = 1.133`) AND 48-RV `SB1SB1` (`K_1 = 18.62`, `K_2 = 7.70 km/s`, `gof = -0.291`)**; epoch mean-longitude phase locks (`Δλ = -179.5°, +177.3°`) break the `180°` node flip directly by spectroscopy, proving **`i_mut = 2.61°`** (`ESA P(<20°) = 99.90%`, excluding `148.8°`); `a_0/a_1 = 0.935 & 0.939` matches ESA `flag = 'A'` masses `(0.87+0.45)+0.45+0.66 = 2.43 M_☉`; **DR4 snaps DR3's `5.79σ` parallax offset (`RUWE_DR3 = 7.03`) `42.5×` tighter to `1.11σ`**, with `ΔRV = 0.11 ± 0.97 km/s` (`0.11σ`), `Δv_tan = 0.499 < v_esc = 0.953 km/s`, **`3.0°` (`9,124`-star) `P_chance = 1 in 317M` (5D) / `0/50,000` shifted cones**, `Y_MA01 = 1.008`, 2,000-orbit true-phase N-body stable; `0` MSC / El-Badry+2021 / `nss_resolved_pair` / `nss_multiplicity` / Paliwal / Zenodo / SkyDex hits | `python3 ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704/verify_elg51.py` |
+
+---
+
 ## Quickstart: Reproduce Every Number & Figure Offline (< 15 Seconds)
 
 ```bash
@@ -211,13 +219,16 @@ python3 ELG-39_to_45_GaiaDR4_MatchedZ_Quasar_Pairs/verify_elg39_45.py
 
 # Wave 13 — Five 7-Band Roman PID 1020 Dusty / Balmer-Break Galaxies (Reclassified)
 python3 ELG-46_to_50_Roman_PID1020_Extragalactic/verify_elg46_50.py
+
+# Wave 14 — WDS 01155-4734 6D-Bound 3+1 Hierarchical Quadruple (Doubly-Confirmed Coplanar Inner Triple)
+python3 ELG-51_WDS01155-4734_GaiaDR4_4932280626718920704/verify_elg51.py
 ```
 
 Every script reads only local frozen public-archive CSV/JSON files and compressed cutouts inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv` for Wave 1), prints a full verification ledger, and regenerates the verification plate under `figures/`.
 
 ## Companion Papers & Telescope Follow-Up Proposals
 
-Eleven self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 37 figures in [`paper/figures/`](paper/figures/), each updated with 2026-12-13 Erratum/Audit notes) cover the complete `ELG-1` through `ELG-50` catalog:
+Twelve self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 38 figures in [`paper/figures/`](paper/figures/), each updated with 2026-12-13 Erratum/Audit notes) cover the complete `ELG-1` through `ELG-51` catalog:
 
 - **Paper I (`ELG-1` – `ELG-5`):** [`paper/manuscript.md`](paper/manuscript.md) · [`paper/manuscript.tex`](paper/manuscript.tex) — *Mid-Infrared Stellar and Passive-Elliptical Anomalies*
 - **Paper II (`ELG-6` – `ELG-9`, `ELG-21` – `ELG-26`):** [`paper/paper2_compact_object_binaries.md`](paper/paper2_compact_object_binaries.md) · [`paper/paper2_compact_object_binaries.tex`](paper/paper2_compact_object_binaries.tex) — *Ten Gaia DR4 Astrometric Dark-Companion Systems Spanning Substellar Remnants to Massive Neutron Stars*
@@ -230,6 +241,7 @@ Eleven self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.t
 - **Paper IX (`ELG-37` standalone):** [`paper/paper9_elg37_halo_compact_triple.md`](paper/paper9_elg37_halo_compact_triple.md) · [`paper/paper9_elg37_halo_compact_triple.tex`](paper/paper9_elg37_halo_compact_triple.tex) — *`ELG-37`: An Ancient Metal-Poor Galactic Halo Wide Hierarchical Triple (`11,400 AU`) Hosting a Dark `1.85 M_☉` Compact Remnant With `< 1 km/s` Kick Ceiling and External DR3–DR4 Orbital Reflex Confirmation*
 - **Paper X (`ELG-38` – `ELG-45`):** [`paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.md`](paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.md) · [`paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex`](paper/paper10_elg38_to_45_gaia_dr4_quasar_pairs.tex) — *Eight Uncataloged Gaia DR4 Lensed / Dual Quasar Candidates (With `BP/RP` Blending & Look-Elsewhere Audit)*
 - **Paper XI (`ELG-46` – `ELG-50`):** [`paper/paper11_elg46_to_50_roman_pid1020_extragalactic.md`](paper/paper11_elg46_to_50_roman_pid1020_extragalactic.md) · [`paper/paper11_elg46_to_50_roman_pid1020_extragalactic.tex`](paper/paper11_elg46_to_50_roman_pid1020_extragalactic.tex) — *Five Uncataloged 7-Band Roman Space Telescope (`PID 1020`) Optically Dark & Balmer-Break Dusty Galaxies (`z ~ 2–4`)*
+- **Paper XII (`ELG-51` standalone):** [`paper/paper12_elg51_wds01155_3plus1_quadruple.md`](paper/paper12_elg51_wds01155_3plus1_quadruple.md) · [`paper/paper12_elg51_wds01155_3plus1_quadruple.tex`](paper/paper12_elg51_wds01155_3plus1_quadruple.tex) — *`ELG-51` (`WDS 01155-4734`): Upgrading a Visual Double into a 6D-Bound `3+1` Hierarchical Quadruple With a Doubly-Confirmed (`OrbitalAlternativeMultiple` + `SB1SB1`) Coplanar (`i_mut = 2.61°`) Inner Triple*
 - **Follow-Up Observing Proposals (`ELG-1` – `ELG-50`, 2026-12-13 Triaged, JWST MIRI/NIRCam, Keck/VLT/Gemini/GTC/LBT/Magellan, SPHERE/Roman, ALMA/NOEMA/VLBA, Chandra/VLA/MeerKAT/FAST):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
 
 ## Citation
